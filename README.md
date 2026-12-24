@@ -1,1 +1,5 @@
-# sammar-game.github.io
+# سمّار · Sammar
+
+The website of Sammar, an Arabic party quiz for two teams.
+
+- [سياسة الخصوصية · Privacy policy](privacy.html)
