@@ -1,0 +1,1732 @@
+[
+ {
+  "id": "wd-cap-Q756617",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة مملكة الدنمارك؟",
+  "answer": "كوبنهاغن",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q954",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما عاصمة زيمبابوي؟",
+  "answer": "هراري",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q953",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة زامبيا؟",
+  "answer": "لوساكا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q958",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "جوبا هي عاصمة أي دولة؟",
+  "answer": "جنوب السودان",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q962",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "بورتو نوفو هي عاصمة أي دولة؟",
+  "answer": "بنين",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q230",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما عاصمة جورجيا؟",
+  "answer": "تبليسي",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q229",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "نيقوسيا هي عاصمة أي دولة؟",
+  "answer": "قبرص",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q232",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "أستانة هي عاصمة أي دولة؟",
+  "answer": "كازاخستان",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q233",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "البلد هي عاصمة أي دولة؟",
+  "answer": "مالطا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q236",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما عاصمة الجبل الأسود؟",
+  "answer": "بودغوريتسا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q16",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة كندا؟",
+  "answer": "أوتاوا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q17",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "طوكيو هي عاصمة أي دولة؟",
+  "answer": "اليابان",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q20",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "أوسلو هي عاصمة أي دولة؟",
+  "answer": "النرويج",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q27",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "دبلن هي عاصمة أي دولة؟",
+  "answer": "أيرلندا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q30",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة الولايات المتحدة؟",
+  "answer": "واشنطن العاصمة",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q31",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "مدينة بروكسل هي عاصمة أي دولة؟",
+  "answer": "بلجيكا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q28",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة المجر؟",
+  "answer": "بودابست",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q29",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة إسبانيا؟",
+  "answer": "مدريد",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q34",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة السويد؟",
+  "answer": "ستوكهولم",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q33",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "هلسنكي هي عاصمة أي دولة؟",
+  "answer": "فنلندا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q38",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة إيطاليا؟",
+  "answer": "روما",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q39",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "برن هي عاصمة أي دولة؟",
+  "answer": "سويسرا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q36",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة بولندا؟",
+  "answer": "وارسو",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q37",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "فيلنيوس هي عاصمة أي دولة؟",
+  "answer": "لتوانيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q43",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة تركيا؟",
+  "answer": "أنقرة",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q40",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "فيينا هي عاصمة أي دولة؟",
+  "answer": "النمسا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q41",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة اليونان؟",
+  "answer": "أثينا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q45",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة البرتغال؟",
+  "answer": "لشبونة",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q79",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "القاهرة هي عاصمة أي دولة؟",
+  "answer": "مصر",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q77",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما عاصمة الأوروغواي؟",
+  "answer": "مونتفيدو",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q114",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما عاصمة كينيا؟",
+  "answer": "نيروبي",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q115",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما عاصمة إثيوبيا؟",
+  "answer": "أديس أبابا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q117",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "أكرا هي عاصمة أي دولة؟",
+  "answer": "غانا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q142",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "باريس هي عاصمة أي دولة؟",
+  "answer": "فرنسا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q145",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة المملكة المتحدة؟",
+  "answer": "لندن",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q148",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة الصين؟",
+  "answer": "بكين",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q159",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "موسكو هي عاصمة أي دولة؟",
+  "answer": "روسيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q183",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "برلين هي عاصمة أي دولة؟",
+  "answer": "ألمانيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q184",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة بيلاروس؟",
+  "answer": "مينسك",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q191",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "تالين هي عاصمة أي دولة؟",
+  "answer": "إستونيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q189",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة آيسلندا؟",
+  "answer": "ريكيافيك",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q211",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ريغا هي عاصمة أي دولة؟",
+  "answer": "لاتفيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q214",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما عاصمة سلوفاكيا؟",
+  "answer": "براتيسلافا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q215",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما عاصمة سلوفينيا؟",
+  "answer": "لبلانة",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q212",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة أوكرانيا؟",
+  "answer": "كييف",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q213",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة جمهورية التشيك؟",
+  "answer": "براغ",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q218",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما عاصمة رومانيا؟",
+  "answer": "بوخارست",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q219",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "صوفيا هي عاصمة أي دولة؟",
+  "answer": "بلغاريا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q217",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما عاصمة مولدوفا؟",
+  "answer": "كيشيناو",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q222",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "تيرانا هي عاصمة أي دولة؟",
+  "answer": "ألبانيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q221",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما عاصمة مقدونيا الشمالية؟",
+  "answer": "إسكوبية",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q227",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة أذربيجان؟",
+  "answer": "باكو",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q224",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "زغرب هي عاصمة أي دولة؟",
+  "answer": "كرواتيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q225",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "سراييفو هي عاصمة أي دولة؟",
+  "answer": "البوسنة والهرسك",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q733",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "أسونسيون هي عاصمة أي دولة؟",
+  "answer": "باراغواي",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q739",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة كولومبيا؟",
+  "answer": "بوغوتا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q736",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما عاصمة الإكوادور؟",
+  "answer": "كيتو",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q754",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "بورت أوف سبين هي عاصمة أي دولة؟",
+  "answer": "ترينيداد وتوباغو",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q757",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة سانت فينسنت والغرينادين؟",
+  "answer": "كينغستاون",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q763",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة سانت كيتس ونيفيس؟",
+  "answer": "باستير",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q760",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة سانت لوسيا؟",
+  "answer": "كاستريس",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q766",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "كينغستون هي عاصمة أي دولة؟",
+  "answer": "جامايكا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q769",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "سانت جورجز هي عاصمة أي دولة؟",
+  "answer": "غرنادة",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q778",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة جزر البهاما؟",
+  "answer": "ناساو",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q783",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "تيغوسيغالبا هي عاصمة أي دولة؟",
+  "answer": "هندوراس",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q781",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "سانت جونز هي عاصمة أي دولة؟",
+  "answer": "أنتيغوا وباربودا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q786",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة جمهورية الدومينيكان؟",
+  "answer": "سانتو دومينغو",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q784",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "روسو هي عاصمة أي دولة؟",
+  "answer": "دومينيكا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q790",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة هايتي؟",
+  "answer": "بورت أو برانس",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q794",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "طهران هي عاصمة أي دولة؟",
+  "answer": "إيران",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q796",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "بغداد هي عاصمة أي دولة؟",
+  "answer": "العراق",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q800",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة كوستاريكا؟",
+  "answer": "سان خوسيه",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q810",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة الأردن؟",
+  "answer": "عَمَّان",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q811",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة نيكاراغوا؟",
+  "answer": "ماناغوا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q813",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "بيشكك هي عاصمة أي دولة؟",
+  "answer": "قرغيزستان",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q819",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "فيينتيان هي عاصمة أي دولة؟",
+  "answer": "لاوس",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q822",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة لبنان؟",
+  "answer": "بيروت",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q826",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة المالديف؟",
+  "answer": "ماليه",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q833",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما عاصمة ماليزيا؟",
+  "answer": "كوالالمبور",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q836",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما عاصمة ميانمار؟",
+  "answer": "نايبيداو",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q837",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما عاصمة نيبال؟",
+  "answer": "كتمندو",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q842",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة سلطنة عمان؟",
+  "answer": "مسقط",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q843",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة باكستان؟",
+  "answer": "إسلام آباد",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q846",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "الدوحة هي عاصمة أي دولة؟",
+  "answer": "قطر",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q851",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة السعودية؟",
+  "answer": "الرياض",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q858",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة سوريا؟",
+  "answer": "دمشق",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q863",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "دوشنبة هي عاصمة أي دولة؟",
+  "answer": "طاجيكستان",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q869",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة تايلاند؟",
+  "answer": "بانكوك",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q874",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "عشق آباد هي عاصمة أي دولة؟",
+  "answer": "تركمانستان",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q878",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "أبو ظبي هي عاصمة أي دولة؟",
+  "answer": "الإمارات العربية المتحدة",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q881",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة فيتنام؟",
+  "answer": "هانوي",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q884",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة كوريا الجنوبية؟",
+  "answer": "سول",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q889",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة أفغانستان؟",
+  "answer": "كابل",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q902",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "دكا هي عاصمة أي دولة؟",
+  "answer": "بنغلاديش",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q912",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "باماكو هي عاصمة أي دولة؟",
+  "answer": "مالي",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q916",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما عاصمة أنغولا؟",
+  "answer": "لواندا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q917",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "تيمفو هي عاصمة أي دولة؟",
+  "answer": "بوتان",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q921",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة بروناي؟",
+  "answer": "بندر سري بكاوان",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q924",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "دودوما هي عاصمة أي دولة؟",
+  "answer": "تنزانيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q928",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "مانيلا هي عاصمة أي دولة؟",
+  "answer": "الفلبين",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q929",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة جمهورية إفريقيا الوسطى؟",
+  "answer": "بنغي",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q945",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة توغو؟",
+  "answer": "لومي",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q963",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما عاصمة بوتسوانا؟",
+  "answer": "غابورون",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q967",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "غيتيغا هي عاصمة أي دولة؟",
+  "answer": "بوروندي",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q965",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة بوركينا فاسو؟",
+  "answer": "واغادوغو",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q970",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "موروني هي عاصمة أي دولة؟",
+  "answer": "جزر القمر",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q971",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "برازافيل هي عاصمة أي دولة؟",
+  "answer": "جمهورية الكونغو",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q974",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "كينشاسا هي عاصمة أي دولة؟",
+  "answer": "جمهورية الكونغو الديمقراطية",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q983",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة غينيا الاستوائية؟",
+  "answer": "سيوداد دي لا باز",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q986",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "أسمرة هي عاصمة أي دولة؟",
+  "answer": "إرتريا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1000",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ليبرفيل هي عاصمة أي دولة؟",
+  "answer": "الغابون",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1006",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة غينيا؟",
+  "answer": "كوناكري",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1007",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "بيساو هي عاصمة أي دولة؟",
+  "answer": "غينيا بيساو",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1005",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "بانجول هي عاصمة أي دولة؟",
+  "answer": "غامبيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1011",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "برايا هي عاصمة أي دولة؟",
+  "answer": "الرأس الأخضر",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1008",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما عاصمة ساحل العاج؟",
+  "answer": "ياموسوكرو",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1009",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ياوندي هي عاصمة أي دولة؟",
+  "answer": "الكاميرون",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1014",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة ليبيريا؟",
+  "answer": "مونروفيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1013",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة ليسوتو؟",
+  "answer": "ماسيرو",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1019",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما عاصمة مدغشقر؟",
+  "answer": "أنتانانريفو",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1016",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة ليبيا؟",
+  "answer": "طرابلس",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1020",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة ملاوي؟",
+  "answer": "ليلونغوي",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1027",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة موريشيوس؟",
+  "answer": "بورت لويس",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1025",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة موريتانيا؟",
+  "answer": "نواكشوط",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1030",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ويندهوك هي عاصمة أي دولة؟",
+  "answer": "ناميبيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1028",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "الرباط هي عاصمة أي دولة؟",
+  "answer": "المغرب",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1029",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "مابوتو هي عاصمة أي دولة؟",
+  "answer": "موزمبيق",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1032",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة النيجر؟",
+  "answer": "نيامي",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1033",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما عاصمة نيجيريا؟",
+  "answer": "أبوجا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1039",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة ساو تومي وبرينسيب؟",
+  "answer": "ساو تومي",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1036",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "كامبالا هي عاصمة أي دولة؟",
+  "answer": "أوغندا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1037",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "كيغالي هي عاصمة أي دولة؟",
+  "answer": "رواندا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1042",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "فكتوريا هي عاصمة أي دولة؟",
+  "answer": "سيشل",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1041",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة السنغال؟",
+  "answer": "دكار",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1044",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة سيراليون؟",
+  "answer": "فريتاون",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1045",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة الصومال؟",
+  "answer": "مقديشو",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q1049",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة السودان؟",
+  "answer": "الخرطوم",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q29999",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "أمستردام هي عاصمة أي دولة؟",
+  "answer": "مملكة هولندا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q242",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة بليز؟",
+  "answer": "بلموبان",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q241",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "هافانا هي عاصمة أي دولة؟",
+  "answer": "كوبا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q244",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "بريدج تاون هي عاصمة أي دولة؟",
+  "answer": "باربادوس",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q252",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة إندونيسيا؟",
+  "answer": "جاكرتا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q265",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة أوزبكستان؟",
+  "answer": "طشقند",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q298",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "سانتياغو هي عاصمة أي دولة؟",
+  "answer": "تشيلي",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q347",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "فادوتس هي عاصمة أي دولة؟",
+  "answer": "ليختنشتاين",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q398",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة البحرين؟",
+  "answer": "المنامة",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q399",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة أرمينيا؟",
+  "answer": "يريفان",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q403",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "بلغراد هي عاصمة أي دولة؟",
+  "answer": "صربيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q408",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة أستراليا؟",
+  "answer": "كانبرا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q414",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة الأرجنتين؟",
+  "answer": "بوينس آيرس",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q419",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما عاصمة بيرو؟",
+  "answer": "ليما",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q423",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة كوريا الشمالية؟",
+  "answer": "بيونغيانغ",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q424",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما عاصمة كمبوديا؟",
+  "answer": "بنوم بنه",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q574",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة تيمور الشرقية؟",
+  "answer": "ديلي",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q657",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما عاصمة تشاد؟",
+  "answer": "انجمينا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q664",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة نيوزيلندا؟",
+  "answer": "ويلينغتون",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q668",
+  "category": "capitals",
+  "level": "green",
+  "type": "normal",
+  "question": "نيو دلهي هي عاصمة أي دولة؟",
+  "answer": "الهند",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q672",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة توفالو؟",
+  "answer": "فونافوتي",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q678",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة تونغا؟",
+  "answer": "نوكو ألوفا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q683",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة ساموا؟",
+  "answer": "أبيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q686",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "بورت فيلا هي عاصمة أي دولة؟",
+  "answer": "فانواتو",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q685",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة جزر سليمان؟",
+  "answer": "هونيارا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q691",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة بابوا غينيا الجديدة؟",
+  "answer": "بورت مورسبي",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q695",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة بالاو؟",
+  "answer": "نغيرولمود",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q697",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة ناورو؟",
+  "answer": "ضاحية يارين",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q702",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة ولايات ميكرونيسيا المتحدة؟",
+  "answer": "باليكير",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q710",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة كيريباتي؟",
+  "answer": "جنوب تاراوا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q711",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما عاصمة منغوليا؟",
+  "answer": "أولان باتور",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q709",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ماجورو هي عاصمة أي دولة؟",
+  "answer": "جزر مارشال",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q712",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "ما عاصمة فيجي؟",
+  "answer": "سوفا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q717",
+  "category": "capitals",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما عاصمة فنزويلا؟",
+  "answer": "كاراكاس",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q730",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "باراماريبو هي عاصمة أي دولة؟",
+  "answer": "سورينام",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-cap-Q734",
+  "category": "capitals",
+  "level": "red",
+  "type": "normal",
+  "question": "جورج تاون هي عاصمة أي دولة؟",
+  "answer": "غيانا",
+  "source": "Wikidata",
+  "license": "CC0"
+ }
+]

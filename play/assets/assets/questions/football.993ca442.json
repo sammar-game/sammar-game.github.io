@@ -1,0 +1,602 @@
+[
+ {
+  "id": "wd-wc-1930",
+  "category": "football",
+  "level": "red",
+  "type": "normal",
+  "question": "أي دولة استضافت كأس العالم لكرة القدم عام 1930؟",
+  "answer": "الأوروغواي",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-wc-1934",
+  "category": "football",
+  "level": "red",
+  "type": "normal",
+  "question": "أي دولة استضافت كأس العالم لكرة القدم عام 1934؟",
+  "answer": "إيطاليا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-wc-1938",
+  "category": "football",
+  "level": "red",
+  "type": "normal",
+  "question": "أي دولة استضافت كأس العالم لكرة القدم عام 1938؟",
+  "answer": "فرنسا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-wc-1950",
+  "category": "football",
+  "level": "red",
+  "type": "normal",
+  "question": "أي دولة استضافت كأس العالم لكرة القدم عام 1950؟",
+  "answer": "البرازيل",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-wc-1954",
+  "category": "football",
+  "level": "red",
+  "type": "normal",
+  "question": "أي دولة استضافت كأس العالم لكرة القدم عام 1954؟",
+  "answer": "سويسرا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-wc-1958",
+  "category": "football",
+  "level": "red",
+  "type": "normal",
+  "question": "أي دولة استضافت كأس العالم لكرة القدم عام 1958؟",
+  "answer": "السويد",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-wc-1962",
+  "category": "football",
+  "level": "red",
+  "type": "normal",
+  "question": "أي دولة استضافت كأس العالم لكرة القدم عام 1962؟",
+  "answer": "تشيلي",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-wc-1966",
+  "category": "football",
+  "level": "red",
+  "type": "normal",
+  "question": "أي دولة استضافت كأس العالم لكرة القدم عام 1966؟",
+  "answer": "المملكة المتحدة",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-wc-1970",
+  "category": "football",
+  "level": "red",
+  "type": "normal",
+  "question": "أي دولة استضافت كأس العالم لكرة القدم عام 1970؟",
+  "answer": "المكسيك",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-wc-1974",
+  "category": "football",
+  "level": "red",
+  "type": "normal",
+  "question": "أي دولة استضافت كأس العالم لكرة القدم عام 1974؟",
+  "answer": "ألمانيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-wc-1978",
+  "category": "football",
+  "level": "red",
+  "type": "normal",
+  "question": "أي دولة استضافت كأس العالم لكرة القدم عام 1978؟",
+  "answer": "الأرجنتين",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-wc-1982",
+  "category": "football",
+  "level": "blue",
+  "type": "normal",
+  "question": "أي دولة استضافت كأس العالم لكرة القدم عام 1982؟",
+  "answer": "إسبانيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-wc-1986",
+  "category": "football",
+  "level": "blue",
+  "type": "normal",
+  "question": "أي دولة استضافت كأس العالم لكرة القدم عام 1986؟",
+  "answer": "المكسيك",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-wc-1990",
+  "category": "football",
+  "level": "blue",
+  "type": "normal",
+  "question": "أي دولة استضافت كأس العالم لكرة القدم عام 1990؟",
+  "answer": "إيطاليا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-wc-1994",
+  "category": "football",
+  "level": "blue",
+  "type": "normal",
+  "question": "أي دولة استضافت كأس العالم لكرة القدم عام 1994؟",
+  "answer": "الولايات المتحدة",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-wc-1998",
+  "category": "football",
+  "level": "blue",
+  "type": "normal",
+  "question": "أي دولة استضافت كأس العالم لكرة القدم عام 1998؟",
+  "answer": "فرنسا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-wc-2006",
+  "category": "football",
+  "level": "green",
+  "type": "normal",
+  "question": "أي دولة استضافت كأس العالم لكرة القدم عام 2006؟",
+  "answer": "ألمانيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-wc-2010",
+  "category": "football",
+  "level": "green",
+  "type": "normal",
+  "question": "أي دولة استضافت كأس العالم لكرة القدم عام 2010؟",
+  "answer": "جنوب إفريقيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-wc-2014",
+  "category": "football",
+  "level": "green",
+  "type": "normal",
+  "question": "أي دولة استضافت كأس العالم لكرة القدم عام 2014؟",
+  "answer": "البرازيل",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-wc-2018",
+  "category": "football",
+  "level": "green",
+  "type": "normal",
+  "question": "أي دولة استضافت كأس العالم لكرة القدم عام 2018؟",
+  "answer": "روسيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-wc-2022",
+  "category": "football",
+  "level": "green",
+  "type": "normal",
+  "question": "أي دولة استضافت كأس العالم لكرة القدم عام 2022؟",
+  "answer": "قطر",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "football-001",
+  "category": "football",
+  "level": "green",
+  "type": "normal",
+  "question": "كم عدد لاعبي الفريق الواحد داخل الملعب في كرة القدم؟",
+  "answer": "11",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-002",
+  "category": "football",
+  "level": "green",
+  "type": "normal",
+  "question": "كم دقيقة مدة مباراة كرة القدم من دون الوقت الإضافي؟",
+  "answer": "90",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-003",
+  "category": "football",
+  "level": "green",
+  "type": "normal",
+  "question": "ما لون البطاقة التي تعني طرد اللاعب؟",
+  "answer": "الحمراء",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-004",
+  "category": "football",
+  "level": "green",
+  "type": "normal",
+  "question": "من أي دولة اللاعب ليونيل ميسي؟",
+  "answer": "الأرجنتين",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-005",
+  "category": "football",
+  "level": "green",
+  "type": "normal",
+  "question": "من أي دولة اللاعب كريستيانو رونالدو؟",
+  "answer": "البرتغال",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-006",
+  "category": "football",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما المنتخب صاحب أكثر ألقاب كأس العالم؟",
+  "answer": "البرازيل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-007",
+  "category": "football",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما المنتخب الذي فاز بكأس العالم 2022؟",
+  "answer": "الأرجنتين",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-008",
+  "category": "football",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما المنتخب العربي الذي وصل إلى نصف نهائي كأس العالم 2022؟",
+  "answer": "المغرب",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-009",
+  "category": "football",
+  "level": "blue",
+  "type": "normal",
+  "question": "من اللاعب المصري الذي لعب لليفربول ولُقّب بالفرعون؟",
+  "answer": "محمد صلاح",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-010",
+  "category": "football",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي نادٍ لعب ميسي قبل انتقاله إلى باريس سان جيرمان؟",
+  "answer": "برشلونة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-011",
+  "category": "football",
+  "level": "green",
+  "type": "normal",
+  "question": "كل كم سنة يُقام كأس العالم؟",
+  "answer": "4 سنوات",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-012",
+  "category": "football",
+  "level": "green",
+  "type": "normal",
+  "question": "ما اسم الحكم الذي يقف على خط الملعب ويرفع الراية؟",
+  "answer": "الحكم المساعد / حكم الراية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-013",
+  "category": "football",
+  "level": "green",
+  "type": "normal",
+  "question": "ما لون بطاقة الإنذار في كرة القدم؟",
+  "answer": "الصفراء",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-014",
+  "category": "football",
+  "level": "green",
+  "type": "normal",
+  "question": "في أي نادٍ إسباني لعب كريستيانو رونالدو 9 مواسم؟",
+  "answer": "ريال مدريد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-015",
+  "category": "football",
+  "level": "green",
+  "type": "normal",
+  "question": "كم شوطاً في مباراة كرة القدم؟",
+  "answer": "2",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-016",
+  "category": "football",
+  "level": "green",
+  "type": "normal",
+  "question": "أي لاعب يُسمح له بلمس الكرة بيده داخل منطقته؟",
+  "answer": "حارس المرمى",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-017",
+  "category": "football",
+  "level": "green",
+  "type": "normal",
+  "question": "من أي دولة اللاعب نيمار؟",
+  "answer": "البرازيل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-018",
+  "category": "football",
+  "level": "green",
+  "type": "normal",
+  "question": "من أي دولة اللاعب كيليان مبابي؟",
+  "answer": "فرنسا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-019",
+  "category": "football",
+  "level": "green",
+  "type": "normal",
+  "question": "ما اسم البطولة التي تجمع منتخبات دول الخليج العربي؟",
+  "answer": "كأس الخليج",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-020",
+  "category": "football",
+  "level": "green",
+  "type": "normal",
+  "question": "أي منتخب يُلقّب بمنتخب السامبا؟",
+  "answer": "البرازيل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-021",
+  "category": "football",
+  "level": "blue",
+  "type": "normal",
+  "question": "من أي مسافة تُلعب ركلة الجزاء؟",
+  "answer": "11 متراً",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-022",
+  "category": "football",
+  "level": "blue",
+  "type": "normal",
+  "question": "أي منتخب فاز بكأس العالم 2018؟",
+  "answer": "فرنسا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-023",
+  "category": "football",
+  "level": "blue",
+  "type": "normal",
+  "question": "أي منتخب فاز بكأس العالم 2014؟",
+  "answer": "ألمانيا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-024",
+  "category": "football",
+  "level": "blue",
+  "type": "normal",
+  "question": "أي منتخب فاز بكأس العالم 2010؟",
+  "answer": "إسبانيا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-025",
+  "category": "football",
+  "level": "blue",
+  "type": "normal",
+  "question": "أي منتخب خليجي فاز بكأس آسيا في 2019 و2023؟",
+  "answer": "قطر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-026",
+  "category": "football",
+  "level": "blue",
+  "type": "normal",
+  "question": "أي منتخب فاز بأكبر عدد من ألقاب كأس الخليج؟",
+  "answer": "الكويت",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-027",
+  "category": "football",
+  "level": "blue",
+  "type": "normal",
+  "question": "أي نادٍ يملك أكثر ألقاب دوري أبطال أوروبا؟",
+  "answer": "ريال مدريد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-028",
+  "category": "football",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم ملعب نادي برشلونة؟",
+  "answer": "كامب نو",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-029",
+  "category": "football",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم ملعب نادي ريال مدريد؟",
+  "answer": "سانتياغو برنابيو",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-030",
+  "category": "football",
+  "level": "blue",
+  "type": "normal",
+  "question": "من اللاعب الجزائري الذي فاز بالدوري الإنجليزي مع ليستر سيتي عام 2016؟",
+  "answer": "رياض محرز",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-031",
+  "category": "football",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي كأس عالم شارك منتخب الكويت؟",
+  "answer": "1982",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-032",
+  "category": "football",
+  "level": "red",
+  "type": "normal",
+  "question": "ما أول منتخب عربي شارك في كأس العالم؟",
+  "answer": "مصر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-033",
+  "category": "football",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي كأس عالم وصلت السعودية إلى الدور الثاني لأول مرة؟",
+  "answer": "1994",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-034",
+  "category": "football",
+  "level": "red",
+  "type": "normal",
+  "question": "من سجّل هدف السعودية الشهير في مرمى بلجيكا في كأس العالم 1994؟",
+  "answer": "سعيد العويران",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-035",
+  "category": "football",
+  "level": "red",
+  "type": "normal",
+  "question": "أي منتخب فازت عليه السعودية 2-1 في كأس العالم 2022؟",
+  "answer": "الأرجنتين",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-036",
+  "category": "football",
+  "level": "red",
+  "type": "normal",
+  "question": "كم هدفاً سجّل الفرنسي جوست فونتين في كأس عالم 1958، وهو رقم قياسي؟",
+  "answer": "13",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-037",
+  "category": "football",
+  "level": "red",
+  "type": "normal",
+  "question": "ما اسم كأس العالم الأولى التي احتفظت بها البرازيل عام 1970؟",
+  "answer": "كأس جول ريميه",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-038",
+  "category": "football",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي سنة تأسس الاتحاد الدولي لكرة القدم (فيفا)؟",
+  "answer": "1904",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "football-039",
+  "category": "football",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي مدينة يقع مقر فيفا؟",
+  "answer": "زيورخ",
+  "source": "claude-draft",
+  "license": "own"
+ }
+]

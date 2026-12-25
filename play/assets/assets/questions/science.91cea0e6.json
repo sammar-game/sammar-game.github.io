@@ -1,0 +1,602 @@
+[
+ {
+  "id": "wd-el-2",
+  "category": "science",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر الهيليوم؟",
+  "answer": "He",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-3",
+  "category": "science",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر الليثيوم؟",
+  "answer": "Li",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-1",
+  "category": "science",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر الهيدروجين؟",
+  "answer": "H",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-9",
+  "category": "science",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر الفلور؟",
+  "answer": "F",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-8",
+  "category": "science",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر الأكسجين؟",
+  "answer": "O",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-4",
+  "category": "science",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر البيريليوم؟",
+  "answer": "Be",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-5",
+  "category": "science",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر البورون؟",
+  "answer": "B",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-12",
+  "category": "science",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر المغنسيوم؟",
+  "answer": "Mg",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-7",
+  "category": "science",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر النيتروجين؟",
+  "answer": "N",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-15",
+  "category": "science",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر الفسفور؟",
+  "answer": "P",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-10",
+  "category": "science",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر النيون؟",
+  "answer": "Ne",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-13",
+  "category": "science",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر الألومنيوم؟",
+  "answer": "Al",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-11",
+  "category": "science",
+  "level": "red",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر الصوديوم؟",
+  "answer": "Na",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-26",
+  "category": "science",
+  "level": "red",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر الحديد؟",
+  "answer": "Fe",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-6",
+  "category": "science",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر الكربون؟",
+  "answer": "C",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-18",
+  "category": "science",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر الأرغون؟",
+  "answer": "Ar",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-14",
+  "category": "science",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر السيليكون؟",
+  "answer": "Si",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-20",
+  "category": "science",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر الكالسيوم؟",
+  "answer": "Ca",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-23",
+  "category": "science",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر الفاناديوم؟",
+  "answer": "V",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-19",
+  "category": "science",
+  "level": "red",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر البوتاسيوم؟",
+  "answer": "K",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-22",
+  "category": "science",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر التيتانيوم؟",
+  "answer": "Ti",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-16",
+  "category": "science",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر الكبريت؟",
+  "answer": "S",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-24",
+  "category": "science",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر الكروم؟",
+  "answer": "Cr",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-21",
+  "category": "science",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر السكانديوم؟",
+  "answer": "Sc",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-17",
+  "category": "science",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر الكلور؟",
+  "answer": "Cl",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-82",
+  "category": "science",
+  "level": "red",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر الرصاص؟",
+  "answer": "Pb",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-25",
+  "category": "science",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر المنغنيز؟",
+  "answer": "Mn",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-80",
+  "category": "science",
+  "level": "red",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر الزئبق؟",
+  "answer": "Hg",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-27",
+  "category": "science",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر الكوبالت؟",
+  "answer": "Co",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-29",
+  "category": "science",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر النحاس؟",
+  "answer": "Cu",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-28",
+  "category": "science",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر النيكل؟",
+  "answer": "Ni",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-30",
+  "category": "science",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر الزنك؟",
+  "answer": "Zn",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-78",
+  "category": "science",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر البلاتين؟",
+  "answer": "Pt",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-79",
+  "category": "science",
+  "level": "red",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر الذهب؟",
+  "answer": "Au",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-47",
+  "category": "science",
+  "level": "red",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر الفضة؟",
+  "answer": "Ag",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-92",
+  "category": "science",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر اليورانيوم؟",
+  "answer": "U",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-50",
+  "category": "science",
+  "level": "red",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر القصدير؟",
+  "answer": "Sn",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-el-53",
+  "category": "science",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما الرمز الكيميائي لعنصر اليود؟",
+  "answer": "I",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "science-001",
+  "category": "science",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الكوكب الأقرب إلى الشمس؟",
+  "answer": "عطارد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "science-002",
+  "category": "science",
+  "level": "green",
+  "type": "normal",
+  "question": "ما أكبر كوكب في المجموعة الشمسية؟",
+  "answer": "المشتري",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "science-003",
+  "category": "science",
+  "level": "green",
+  "type": "normal",
+  "question": "كم رِجلاً للعنكبوت؟",
+  "answer": "8",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "science-004",
+  "category": "science",
+  "level": "green",
+  "type": "normal",
+  "question": "ما أكبر حيوان على الأرض؟",
+  "answer": "الحوت الأزرق",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "science-005",
+  "category": "science",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما الغاز الذي تمتصه النباتات من الهواء لتصنع غذاءها؟",
+  "answer": "ثاني أكسيد الكربون",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "science-006",
+  "category": "science",
+  "level": "blue",
+  "type": "normal",
+  "question": "كم قلباً للأخطبوط؟",
+  "answer": "3",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "science-007",
+  "category": "science",
+  "level": "blue",
+  "type": "normal",
+  "question": "عند كم درجة مئوية يغلي الماء عند سطح البحر؟",
+  "answer": "100",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "science-008",
+  "category": "science",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما أسرع حيوان بري؟",
+  "answer": "الفهد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "science-009",
+  "category": "science",
+  "level": "red",
+  "type": "normal",
+  "question": "كم عظمة في جسم الإنسان البالغ؟",
+  "answer": "206",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "science-010",
+  "category": "science",
+  "level": "red",
+  "type": "normal",
+  "question": "ما الغاز الأكثر وفرة في الغلاف الجوي للأرض؟",
+  "answer": "النيتروجين",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "science-011",
+  "category": "science",
+  "level": "red",
+  "type": "normal",
+  "question": "ما أكبر عضو في جسم الإنسان؟",
+  "answer": "الجلد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "science-012",
+  "category": "science",
+  "level": "red",
+  "type": "normal",
+  "question": "كم دقيقة تقريباً يحتاج ضوء الشمس ليصل إلى الأرض؟",
+  "answer": "8 دقائق",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "science-013",
+  "category": "science",
+  "level": "blue",
+  "type": "normal",
+  "question": "كم كوكباً في المجموعة الشمسية؟",
+  "answer": "8",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "science-014",
+  "category": "science",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما أقرب نجم إلى الأرض؟",
+  "answer": "الشمس",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "science-015",
+  "category": "science",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم العملية التي تصنع بها النباتات غذاءها من ضوء الشمس؟",
+  "answer": "البناء الضوئي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "science-016",
+  "category": "science",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما أطول حيوان في العالم؟",
+  "answer": "الزرافة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "science-017",
+  "category": "science",
+  "level": "red",
+  "type": "normal",
+  "question": "ما أصغر كوكب في المجموعة الشمسية؟",
+  "answer": "عطارد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "science-018",
+  "category": "science",
+  "level": "red",
+  "type": "normal",
+  "question": "ما العنصر الأكثر وفرة في القشرة الأرضية؟",
+  "answer": "الأكسجين",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "science-019",
+  "category": "science",
+  "level": "red",
+  "type": "normal",
+  "question": "ما أطول عظمة في جسم الإنسان؟",
+  "answer": "عظمة الفخذ",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "science-020",
+  "category": "science",
+  "level": "red",
+  "type": "normal",
+  "question": "ما اسم الطبقة التي تحمي الأرض من الأشعة فوق البنفسجية؟",
+  "answer": "طبقة الأوزون",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "science-021",
+  "category": "science",
+  "level": "red",
+  "type": "normal",
+  "question": "كم تبلغ سرعة الضوء تقريباً؟",
+  "answer": "300 ألف كيلومتر في الثانية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "science-022",
+  "category": "science",
+  "level": "red",
+  "type": "normal",
+  "question": "ما فصيلة الدم التي تُسمّى «المتبرّع العام»؟",
+  "answer": "O سالب",
+  "source": "claude-draft",
+  "license": "own"
+ }
+]

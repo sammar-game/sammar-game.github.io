@@ -1,0 +1,77 @@
+[
+ {
+  "id": "capitals",
+  "name": "عواصم",
+  "file": "assets/questions/capitals.json"
+ },
+ {
+  "id": "flags",
+  "name": "أعلام",
+  "file": "assets/questions/flags.json"
+ },
+ {
+  "id": "landmarks",
+  "name": "معالم",
+  "file": "assets/questions/landmarks.json"
+ },
+ {
+  "id": "science",
+  "name": "علوم وطبيعة",
+  "file": "assets/questions/science.json"
+ },
+ {
+  "id": "football",
+  "name": "كرة القدم",
+  "file": "assets/questions/football.json"
+ },
+ {
+  "id": "food",
+  "name": "طعام",
+  "file": "assets/questions/food.json"
+ },
+ {
+  "id": "gulf",
+  "name": "خليجنا",
+  "file": "assets/questions/gulf.json"
+ },
+ {
+  "id": "arab_history",
+  "name": "تاريخ عربي",
+  "file": "assets/questions/arab_history.json"
+ },
+ {
+  "id": "arabic",
+  "name": "لغة عربية",
+  "file": "assets/questions/arabic.json"
+ },
+ {
+  "id": "translate",
+  "name": "ترجم",
+  "file": "assets/questions/translate.json"
+ },
+ {
+  "id": "tech",
+  "name": "تكنولوجيا",
+  "file": "assets/questions/tech.json"
+ },
+ {
+  "id": "characters",
+  "name": "من أي عمل؟",
+  "file": "assets/questions/characters.json"
+ },
+ {
+  "id": "list",
+  "name": "عدّد",
+  "file": "assets/questions/list.json"
+ },
+ {
+  "id": "order",
+  "name": "رتّبها",
+  "file": "assets/questions/order.json"
+ },
+ {
+  "id": "act",
+  "name": "مثّلها",
+  "file": "assets/questions/act.json"
+ }
+]

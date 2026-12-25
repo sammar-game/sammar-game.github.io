@@ -1,0 +1,602 @@
+[
+ {
+  "id": "arabic-001",
+  "category": "arabic",
+  "level": "green",
+  "type": "normal",
+  "question": "ما جمع كلمة \"كتاب\"؟",
+  "answer": "كُتُب",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-002",
+  "category": "arabic",
+  "level": "green",
+  "type": "normal",
+  "question": "ما جمع كلمة \"بيت\"؟",
+  "answer": "بيوت / أبيات",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-003",
+  "category": "arabic",
+  "level": "green",
+  "type": "normal",
+  "question": "ما مفرد كلمة \"أقلام\"؟",
+  "answer": "قلم",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-004",
+  "category": "arabic",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عكس كلمة \"طويل\"؟",
+  "answer": "قصير",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-005",
+  "category": "arabic",
+  "level": "green",
+  "type": "normal",
+  "question": "ما مرادف كلمة \"سعيد\"؟",
+  "answer": "فرحان / مسرور",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-006",
+  "category": "arabic",
+  "level": "green",
+  "type": "normal",
+  "question": "كم عدد حروف اللغة العربية؟",
+  "answer": "28",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-007",
+  "category": "arabic",
+  "level": "green",
+  "type": "normal",
+  "question": "ما جمع كلمة \"ولد\"؟",
+  "answer": "أولاد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-008",
+  "category": "arabic",
+  "level": "green",
+  "type": "normal",
+  "question": "ما مؤنث كلمة \"أحمر\"؟",
+  "answer": "حمراء",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-009",
+  "category": "arabic",
+  "level": "green",
+  "type": "normal",
+  "question": "ما معنى كلمة \"الغيث\"؟",
+  "answer": "المطر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-010",
+  "category": "arabic",
+  "level": "green",
+  "type": "normal",
+  "question": "ماذا يُسمّى بيت الطائر؟",
+  "answer": "العُش",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-011",
+  "category": "arabic",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما جمع كلمة \"امرأة\"؟",
+  "answer": "نساء / نسوة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-012",
+  "category": "arabic",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما معنى كلمة \"الهِزَبْر\"؟",
+  "answer": "الأسد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-013",
+  "category": "arabic",
+  "level": "blue",
+  "type": "normal",
+  "question": "ماذا يُسمّى صغير الأسد؟",
+  "answer": "الشِّبل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-014",
+  "category": "arabic",
+  "level": "blue",
+  "type": "normal",
+  "question": "ماذا يُسمّى صوت الحصان؟",
+  "answer": "الصهيل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-015",
+  "category": "arabic",
+  "level": "blue",
+  "type": "normal",
+  "question": "ماذا يُسمّى صوت الأسد؟",
+  "answer": "الزئير",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-016",
+  "category": "arabic",
+  "level": "blue",
+  "type": "normal",
+  "question": "ماذا يُسمّى بيت النحل؟",
+  "answer": "الخلية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-017",
+  "category": "arabic",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما معنى كلمة \"اليَراع\"؟",
+  "answer": "القلم / القصب",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-018",
+  "category": "arabic",
+  "level": "blue",
+  "type": "normal",
+  "question": "ماذا يُسمّى صوت الضفدع؟",
+  "answer": "النقيق",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-019",
+  "category": "arabic",
+  "level": "blue",
+  "type": "normal",
+  "question": "ماذا يُسمّى صغير الحصان؟",
+  "answer": "المُهر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-020",
+  "category": "arabic",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما جمع كلمة \"ليلة\"؟",
+  "answer": "ليالٍ / ليالي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-021",
+  "category": "arabic",
+  "level": "red",
+  "type": "normal",
+  "question": "ما مفرد كلمة \"أنامل\"؟",
+  "answer": "أُنمُلة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-022",
+  "category": "arabic",
+  "level": "red",
+  "type": "normal",
+  "question": "ما جمع كلمة \"مِرآة\"؟",
+  "answer": "مرايا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-023",
+  "category": "arabic",
+  "level": "red",
+  "type": "normal",
+  "question": "ما جمع كلمة \"دُنيا\"؟",
+  "answer": "دُنى",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-024",
+  "category": "arabic",
+  "level": "red",
+  "type": "normal",
+  "question": "ما معنى كلمة \"السَّغَب\"؟",
+  "answer": "الجوع",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-025",
+  "category": "arabic",
+  "level": "red",
+  "type": "normal",
+  "question": "ماذا يُسمّى صغير الجمل؟",
+  "answer": "الحُوار",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-026",
+  "category": "arabic",
+  "level": "red",
+  "type": "normal",
+  "question": "ماذا يُسمّى صغير الغزال؟",
+  "answer": "الخِشف",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-027",
+  "category": "arabic",
+  "level": "red",
+  "type": "normal",
+  "question": "ماذا يُسمّى صغير الفيل؟",
+  "answer": "الدَّغفل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-028",
+  "category": "arabic",
+  "level": "red",
+  "type": "normal",
+  "question": "ما معنى كلمة \"اليَمّ\"؟",
+  "answer": "البحر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-029",
+  "category": "arabic",
+  "level": "red",
+  "type": "normal",
+  "question": "أي حرف يُكتب ولا يُنطق في اسم \"عمرو\"؟",
+  "answer": "الواو",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-030",
+  "category": "arabic",
+  "level": "red",
+  "type": "normal",
+  "question": "كم عدد الحروف الشمسية في العربية؟",
+  "answer": "14",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-031",
+  "category": "arabic",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عكس كلمة \"كبير\"؟",
+  "answer": "صغير",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-032",
+  "category": "arabic",
+  "level": "green",
+  "type": "normal",
+  "question": "ما جمع كلمة \"شجرة\"؟",
+  "answer": "أشجار",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-033",
+  "category": "arabic",
+  "level": "green",
+  "type": "normal",
+  "question": "ما مفرد كلمة \"نجوم\"؟",
+  "answer": "نجم",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-034",
+  "category": "arabic",
+  "level": "green",
+  "type": "normal",
+  "question": "ما مؤنث كلمة \"أبيض\"؟",
+  "answer": "بيضاء",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-035",
+  "category": "arabic",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عكس كلمة \"حار\"؟",
+  "answer": "بارد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-036",
+  "category": "arabic",
+  "level": "green",
+  "type": "normal",
+  "question": "ما جمع كلمة \"عين\"؟",
+  "answer": "عيون",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-037",
+  "category": "arabic",
+  "level": "green",
+  "type": "normal",
+  "question": "ماذا يُسمّى صوت القطة؟",
+  "answer": "المواء",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-038",
+  "category": "arabic",
+  "level": "green",
+  "type": "normal",
+  "question": "ماذا يُسمّى صغير الكلب؟",
+  "answer": "الجرو",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-039",
+  "category": "arabic",
+  "level": "green",
+  "type": "normal",
+  "question": "ما جمع كلمة \"صديق\"؟",
+  "answer": "أصدقاء",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-040",
+  "category": "arabic",
+  "level": "green",
+  "type": "normal",
+  "question": "ما آخر حرف في الحروف الهجائية العربية؟",
+  "answer": "الياء",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-041",
+  "category": "arabic",
+  "level": "blue",
+  "type": "normal",
+  "question": "ماذا يُسمّى صوت الحمام؟",
+  "answer": "الهديل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-042",
+  "category": "arabic",
+  "level": "blue",
+  "type": "normal",
+  "question": "ماذا يُسمّى صوت الذئب؟",
+  "answer": "العُواء",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-043",
+  "category": "arabic",
+  "level": "blue",
+  "type": "normal",
+  "question": "ماذا يُسمّى صوت الجمل؟",
+  "answer": "الرُّغاء",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-044",
+  "category": "arabic",
+  "level": "blue",
+  "type": "normal",
+  "question": "ماذا يُسمّى بيت الأسد؟",
+  "answer": "العرين",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-045",
+  "category": "arabic",
+  "level": "blue",
+  "type": "normal",
+  "question": "ماذا يُسمّى بيت النمل؟",
+  "answer": "القرية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-046",
+  "category": "arabic",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما جمع كلمة \"قاضٍ\"؟",
+  "answer": "قضاة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-047",
+  "category": "arabic",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما معنى كلمة \"السَّنا\"؟",
+  "answer": "الضوء",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-048",
+  "category": "arabic",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما معنى كلمة \"العَبْرة\"؟",
+  "answer": "الدمعة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-049",
+  "category": "arabic",
+  "level": "blue",
+  "type": "normal",
+  "question": "ماذا يُسمّى صغير البقرة؟",
+  "answer": "العِجل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-050",
+  "category": "arabic",
+  "level": "blue",
+  "type": "normal",
+  "question": "ماذا يُسمّى صغير الدجاجة؟",
+  "answer": "الكتكوت / الصوص",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-051",
+  "category": "arabic",
+  "level": "red",
+  "type": "normal",
+  "question": "ما معنى كلمة \"الأَيْك\"؟",
+  "answer": "الشجر الكثيف الملتف",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-052",
+  "category": "arabic",
+  "level": "red",
+  "type": "normal",
+  "question": "ماذا يُسمّى صغير الضبع؟",
+  "answer": "الفُرعُل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-053",
+  "category": "arabic",
+  "level": "red",
+  "type": "normal",
+  "question": "ماذا يُسمّى صغير الثعلب؟",
+  "answer": "الهِجرِس",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-054",
+  "category": "arabic",
+  "level": "red",
+  "type": "normal",
+  "question": "ماذا يُسمّى صوت الغراب؟",
+  "answer": "النعيق",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-055",
+  "category": "arabic",
+  "level": "red",
+  "type": "normal",
+  "question": "ماذا يُسمّى صوت البقرة؟",
+  "answer": "الخُوار",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-056",
+  "category": "arabic",
+  "level": "red",
+  "type": "normal",
+  "question": "ماذا يُسمّى صوت الأفعى؟",
+  "answer": "الفحيح",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-057",
+  "category": "arabic",
+  "level": "red",
+  "type": "normal",
+  "question": "ما جمع كلمة \"فم\"؟",
+  "answer": "أفواه",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-058",
+  "category": "arabic",
+  "level": "red",
+  "type": "normal",
+  "question": "ما معنى كلمة \"الحُسام\"؟",
+  "answer": "السيف",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-059",
+  "category": "arabic",
+  "level": "red",
+  "type": "normal",
+  "question": "ما معنى كلمة \"اللُّجين\"؟",
+  "answer": "الفضة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arabic-060",
+  "category": "arabic",
+  "level": "red",
+  "type": "normal",
+  "question": "ما معنى كلمة \"العَسجد\"؟",
+  "answer": "الذهب",
+  "source": "claude-draft",
+  "license": "own"
+ }
+]

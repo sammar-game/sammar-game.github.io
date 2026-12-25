@@ -1,0 +1,707 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "url": "assets/AssetManifest.68190bcc.bin",
+      "hash": "68190bcc",
+      "size": 5830,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/AssetManifest.bin.886cf7a5.json",
+      "hash": "886cf7a5",
+      "size": 7778,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/FontManifest.bc745654.json",
+      "hash": "bc745654",
+      "size": 578,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/NOTICES.0f36ddce",
+      "hash": "0f36ddce",
+      "size": 1385470,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/LICENSE.8f1195d5.txt",
+      "hash": "8f1195d5",
+      "size": 1087,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/ae.cabaa271.png",
+      "hash": "cabaa271",
+      "size": 4053,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/ar.0a8708ff.png",
+      "hash": "0a8708ff",
+      "size": 21558,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/au.2d793d49.png",
+      "hash": "2d793d49",
+      "size": 17420,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/bd.af1a6737.png",
+      "hash": "af1a6737",
+      "size": 9417,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/be.7ac59df7.png",
+      "hash": "7ac59df7",
+      "size": 4056,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/bh.4adc3e2b.png",
+      "hash": "4adc3e2b",
+      "size": 11320,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/br.ddc8d769.png",
+      "hash": "ddc8d769",
+      "size": 26359,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/bt.b72224be.png",
+      "hash": "b72224be",
+      "size": 66478,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/ca.ced61696.png",
+      "hash": "ced61696",
+      "size": 10555,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/ch.37550f92.png",
+      "hash": "37550f92",
+      "size": 4223,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/cl.72c8f8eb.png",
+      "hash": "72c8f8eb",
+      "size": 6844,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/cn.6e0b0286.png",
+      "hash": "6e0b0286",
+      "size": 9817,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/co.1903b336.png",
+      "hash": "1903b336",
+      "size": 4048,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/de.3f853395.png",
+      "hash": "3f853395",
+      "size": 4044,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/dj.7687f8a6.png",
+      "hash": "7687f8a6",
+      "size": 7812,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/dz.aa6a5dbf.png",
+      "hash": "aa6a5dbf",
+      "size": 12243,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/eg.b0bb5876.png",
+      "hash": "b0bb5876",
+      "size": 18374,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/er.29ab023e.png",
+      "hash": "29ab023e",
+      "size": 25750,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/es.cc6b5abe.png",
+      "hash": "cc6b5abe",
+      "size": 27874,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/fr.a7f4d474.png",
+      "hash": "a7f4d474",
+      "size": 4054,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/gb.3e0c98f3.png",
+      "hash": "3e0c98f3",
+      "size": 10118,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/gr.9e40173f.png",
+      "hash": "9e40173f",
+      "size": 4169,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/id.a5aa2055.png",
+      "hash": "a5aa2055",
+      "size": 4038,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/ie.b7c37480.png",
+      "hash": "b7c37480",
+      "size": 4054,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/in.5c8b7253.png",
+      "hash": "5c8b7253",
+      "size": 15966,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/iq.e4ea94cc.png",
+      "hash": "e4ea94cc",
+      "size": 9193,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/it.04f49a0b.png",
+      "hash": "04f49a0b",
+      "size": 4055,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/jm.757d3eca.png",
+      "hash": "757d3eca",
+      "size": 12580,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/jo.f2a7c284.png",
+      "hash": "f2a7c284",
+      "size": 7191,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/jp.f9ae325b.png",
+      "hash": "f9ae325b",
+      "size": 9475,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/km.963f0a64.png",
+      "hash": "963f0a64",
+      "size": 13462,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/kr.2df281d0.png",
+      "hash": "2df281d0",
+      "size": 24582,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/kw.b635ac06.png",
+      "hash": "b635ac06",
+      "size": 5389,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/kz.65d772a2.png",
+      "hash": "65d772a2",
+      "size": 48305,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/lb.b5f6bd2e.png",
+      "hash": "b5f6bd2e",
+      "size": 16854,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/lk.883521e1.png",
+      "hash": "883521e1",
+      "size": 30326,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/ma.105409cc.png",
+      "hash": "105409cc",
+      "size": 8378,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/mr.2882c985.png",
+      "hash": "2882c985",
+      "size": 11787,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/mx.56b83653.png",
+      "hash": "56b83653",
+      "size": 27443,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/my.7445a066.png",
+      "hash": "7445a066",
+      "size": 13774,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/ng.1d5d90b3.png",
+      "hash": "1d5d90b3",
+      "size": 4050,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/nl.4e6cd215.png",
+      "hash": "4e6cd215",
+      "size": 4052,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/np.8fe61637.png",
+      "hash": "8fe61637",
+      "size": 19582,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/om.8b511632.png",
+      "hash": "8b511632",
+      "size": 14314,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/pk.9baff27e.png",
+      "hash": "9baff27e",
+      "size": 10510,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/ps.6db62b8a.png",
+      "hash": "6db62b8a",
+      "size": 5669,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/pt.91db846e.png",
+      "hash": "91db846e",
+      "size": 31171,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/qa.d1c7f174.png",
+      "hash": "d1c7f174",
+      "size": 11500,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/ru.654c5f63.png",
+      "hash": "654c5f63",
+      "size": 4043,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/sa.cd45b649.png",
+      "hash": "cd45b649",
+      "size": 29995,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/sd.9b9f5502.png",
+      "hash": "9b9f5502",
+      "size": 5809,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/se.541f2c49.png",
+      "hash": "541f2c49",
+      "size": 4072,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/so.ee3f99c3.png",
+      "hash": "ee3f99c3",
+      "size": 8424,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/ss.a6f52e32.png",
+      "hash": "a6f52e32",
+      "size": 11234,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/tn.cb424de9.png",
+      "hash": "cb424de9",
+      "size": 14610,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/tr.dd1ad640.png",
+      "hash": "dd1ad640",
+      "size": 12100,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/ua.2bface8a.png",
+      "hash": "2bface8a",
+      "size": 4037,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/us.7b8b52cb.png",
+      "hash": "7b8b52cb",
+      "size": 20505,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/ye.c749971e.png",
+      "hash": "c749971e",
+      "size": 4042,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/flags/za.008b126d.png",
+      "hash": "008b126d",
+      "size": 18564,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/fonts/ElMessiri-Bold.0ad7d761.ttf",
+      "hash": "0ad7d761",
+      "size": 83884,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/fonts/Lalezar-Regular.f976dfc4.ttf",
+      "hash": "f976dfc4",
+      "size": 253896,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/fonts/OFL-ElMessiri.b6911372.txt",
+      "hash": "b6911372",
+      "size": 4390,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/fonts/OFL-Lalezar.327bac41.txt",
+      "hash": "327bac41",
+      "size": 4383,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/fonts/OFL.9b584984.txt",
+      "hash": "9b584984",
+      "size": 4464,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/fonts/Tajawal-Bold.0342ab6b.ttf",
+      "hash": "0342ab6b",
+      "size": 59988,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/fonts/Tajawal-ExtraBold.3d1298b7.ttf",
+      "hash": "3d1298b7",
+      "size": 59648,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/fonts/Tajawal-Regular.6882892d.ttf",
+      "hash": "6882892d",
+      "size": 60364,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/questions/act.970dc5a2.json",
+      "hash": "970dc5a2",
+      "size": 11802,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/questions/arab_history.e8ac3bab.json",
+      "hash": "e8ac3bab",
+      "size": 17028,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/questions/arabic.bd96bc29.json",
+      "hash": "bd96bc29",
+      "size": 13622,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/questions/capitals.a7d71bdf.json",
+      "hash": "a7d71bdf",
+      "size": 39003,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/questions/categories.43854cc1.json",
+      "hash": "43854cc1",
+      "size": 1419,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/questions/characters.800ec3dc.json",
+      "hash": "800ec3dc",
+      "size": 15128,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/questions/flags.23081477.json",
+      "hash": "23081477",
+      "size": 15029,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/questions/food.07b437e1.json",
+      "hash": "07b437e1",
+      "size": 15740,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/questions/football.993ca442.json",
+      "hash": "993ca442",
+      "size": 15991,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/questions/gulf.41205b6e.json",
+      "hash": "41205b6e",
+      "size": 16002,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/questions/landmarks.8cf84951.json",
+      "hash": "8cf84951",
+      "size": 22403,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/questions/list.b8a74f9e.json",
+      "hash": "b8a74f9e",
+      "size": 21151,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/questions/order.040f9618.json",
+      "hash": "040f9618",
+      "size": 24177,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/questions/science.91cea0e6.json",
+      "hash": "91cea0e6",
+      "size": 14375,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/questions/tech.737db7df.json",
+      "hash": "737db7df",
+      "size": 15119,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/questions/translate.72e6e8bc.json",
+      "hash": "72e6e8bc",
+      "size": 13276,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/sounds/tick.9c5c55a3.wav",
+      "hash": "9c5c55a3",
+      "size": 2690,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/fonts/MaterialIcons-Regular.67be1b00.otf",
+      "hash": "67be1b00",
+      "size": 4320,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/fonts/fallback/Roboto-Regular.79e85140.ttf",
+      "hash": "79e85140",
+      "size": 171676,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/shaders/ink_sparkle.2dca5ab9.frag",
+      "hash": "2dca5ab9",
+      "size": 8890,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/shaders/stretch_effect.ab412f07.frag",
+      "hash": "ab412f07",
+      "size": 6737,
+      "urlHashed": true
+    },
+    {
+      "url": "canvaskit/canvaskit.js",
+      "hash": "4719b51c",
+      "size": 87031,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/canvaskit.wasm",
+      "hash": "f3c2ff16",
+      "size": 7315452,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/chromium/canvaskit.js",
+      "hash": "b836e30a",
+      "size": 86270,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/chromium/canvaskit.wasm",
+      "hash": "e269e717",
+      "size": 5463539,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/skwasm.js",
+      "hash": "02e82120",
+      "size": 63987,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/skwasm.wasm",
+      "hash": "eee8d996",
+      "size": 3612593,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/skwasm_heavy.js",
+      "hash": "545e678b",
+      "size": 64100,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/skwasm_heavy.wasm",
+      "hash": "7f038b46",
+      "size": 5232730,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/webparagraph/canvaskit.js",
+      "hash": "6a95972e",
+      "size": 76114,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/webparagraph/canvaskit.wasm",
+      "hash": "01f0337c",
+      "size": 3753480,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/wimp.js",
+      "hash": "7a8fd95f",
+      "size": 59634,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/wimp.wasm",
+      "hash": "ff8c68c4",
+      "size": 3605233,
+      "urlHashed": false
+    },
+    {
+      "url": "favicon.png",
+      "hash": "cadb9d6c",
+      "size": 696,
+      "urlHashed": false
+    },
+    {
+      "url": "flutter.js",
+      "hash": "d2e7708f",
+      "size": 13169,
+      "urlHashed": false
+    },
+    {
+      "url": "flutter_bootstrap.js",
+      "hash": "659f6f2c",
+      "size": 14687,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-192.png",
+      "hash": "44185d93",
+      "size": 20312,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-512.png",
+      "hash": "fbaeb2bd",
+      "size": 84686,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-maskable-192.png",
+      "hash": "44185d93",
+      "size": 20312,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-maskable-512.png",
+      "hash": "fbaeb2bd",
+      "size": 84686,
+      "urlHashed": false
+    },
+    {
+      "url": "index.html",
+      "hash": "9f4d51d3",
+      "size": 1774,
+      "urlHashed": false
+    },
+    {
+      "url": "main.dart.1305a80b.js",
+      "hash": "1305a80b",
+      "size": 3275862,
+      "urlHashed": true
+    },
+    {
+      "url": "manifest.json",
+      "hash": "53dbf7a6",
+      "size": 933,
+      "urlHashed": false
+    },
+    {
+      "url": "version.json",
+      "hash": "20aa8d91",
+      "size": 82,
+      "urlHashed": false
+    }
+  ]
+}

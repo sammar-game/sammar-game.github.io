@@ -1,0 +1,962 @@
+[
+ {
+  "id": "order-001",
+  "category": "order",
+  "level": "green",
+  "type": "order",
+  "question": "رتّبها بالترتيب (أيام الأسبوع)",
+  "items": [
+   "الأحد",
+   "الاثنين",
+   "الثلاثاء",
+   "الأربعاء"
+  ],
+  "answer": "الأحد ← الاثنين ← الثلاثاء ← الأربعاء",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-002",
+  "category": "order",
+  "level": "green",
+  "type": "order",
+  "question": "رتّب من الأصغر إلى الأكبر",
+  "items": [
+   "نملة",
+   "قطة",
+   "حصان",
+   "فيل"
+  ],
+  "answer": "نملة ← قطة ← حصان ← فيل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-003",
+  "category": "order",
+  "level": "green",
+  "type": "order",
+  "question": "رتّب من الأصغر إلى الأكبر",
+  "items": [
+   "كيلوبايت",
+   "ميجابايت",
+   "جيجابايت",
+   "تيرابايت"
+  ],
+  "answer": "كيلوبايت ← ميجابايت ← جيجابايت ← تيرابايت",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-004",
+  "category": "order",
+  "level": "green",
+  "type": "order",
+  "question": "رتّب من الأقرب إلى الشمس",
+  "items": [
+   "عطارد",
+   "الزهرة",
+   "الأرض",
+   "المريخ"
+  ],
+  "answer": "عطارد ← الزهرة ← الأرض ← المريخ",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-005",
+  "category": "order",
+  "level": "green",
+  "type": "order",
+  "question": "رتّب من الأقصر إلى الأطول",
+  "items": [
+   "ملليمتر",
+   "سنتيمتر",
+   "متر",
+   "كيلومتر"
+  ],
+  "answer": "ملليمتر ← سنتيمتر ← متر ← كيلومتر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-006",
+  "category": "order",
+  "level": "green",
+  "type": "order",
+  "question": "رتّبها بالترتيب (الفصول بدءاً من الشتاء)",
+  "items": [
+   "الشتاء",
+   "الربيع",
+   "الصيف",
+   "الخريف"
+  ],
+  "answer": "الشتاء ← الربيع ← الصيف ← الخريف",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-007",
+  "category": "order",
+  "level": "green",
+  "type": "order",
+  "question": "رتّب من الأصغر إلى الأكبر",
+  "items": [
+   "عشرة",
+   "مئة",
+   "ألف",
+   "مليون"
+  ],
+  "answer": "عشرة ← مئة ← ألف ← مليون",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-008",
+  "category": "order",
+  "level": "green",
+  "type": "order",
+  "question": "رتّب مراحل العمر من الأصغر",
+  "items": [
+   "طفل",
+   "مراهق",
+   "شاب",
+   "عجوز"
+  ],
+  "answer": "طفل ← مراهق ← شاب ← عجوز",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-009",
+  "category": "order",
+  "level": "green",
+  "type": "order",
+  "question": "رتّبها بالترتيب (الأشهر الميلادية)",
+  "items": [
+   "يناير",
+   "مارس",
+   "يونيو",
+   "أكتوبر"
+  ],
+  "answer": "يناير ← مارس ← يونيو ← أكتوبر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-010",
+  "category": "order",
+  "level": "green",
+  "type": "order",
+  "question": "رتّب من الأقصر إلى الأطول مدة",
+  "items": [
+   "دقيقة",
+   "ساعة",
+   "يوم",
+   "أسبوع"
+  ],
+  "answer": "دقيقة ← ساعة ← يوم ← أسبوع",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-011",
+  "category": "order",
+  "level": "green",
+  "type": "order",
+  "question": "رتّب مراحل حياة الفراشة",
+  "items": [
+   "بيضة",
+   "يرقة",
+   "شرنقة",
+   "فراشة"
+  ],
+  "answer": "بيضة ← يرقة ← شرنقة ← فراشة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-012",
+  "category": "order",
+  "level": "green",
+  "type": "order",
+  "question": "رتّب من الأخف إلى الأثقل",
+  "items": [
+   "ريشة",
+   "تفاحة",
+   "بطيخة",
+   "ثلاجة"
+  ],
+  "answer": "ريشة ← تفاحة ← بطيخة ← ثلاجة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-013",
+  "category": "order",
+  "level": "green",
+  "type": "order",
+  "question": "رتّبها بالترتيب (حسب الحروف الهجائية)",
+  "items": [
+   "ب",
+   "ج",
+   "س",
+   "ي"
+  ],
+  "answer": "ب ← ج ← س ← ي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-014",
+  "category": "order",
+  "level": "green",
+  "type": "order",
+  "question": "رتّب من الأقصر إلى الأطول",
+  "items": [
+   "قلم",
+   "باب",
+   "نخلة",
+   "برج خليفة"
+  ],
+  "answer": "قلم ← باب ← نخلة ← برج خليفة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-015",
+  "category": "order",
+  "level": "green",
+  "type": "order",
+  "question": "رتّب من الأقل أرجلاً إلى الأكثر",
+  "items": [
+   "ثعبان",
+   "دجاجة",
+   "قطة",
+   "عنكبوت"
+  ],
+  "answer": "ثعبان ← دجاجة ← قطة ← عنكبوت",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-016",
+  "category": "order",
+  "level": "green",
+  "type": "order",
+  "question": "رتّبها بالترتيب (أوقات اليوم بدءاً من الفجر)",
+  "items": [
+   "الفجر",
+   "الظهر",
+   "العصر",
+   "المغرب"
+  ],
+  "answer": "الفجر ← الظهر ← العصر ← المغرب",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-017",
+  "category": "order",
+  "level": "green",
+  "type": "order",
+  "question": "رتّب من الأصغر إلى الأكبر",
+  "items": [
+   "قرية",
+   "مدينة",
+   "دولة",
+   "قارة"
+  ],
+  "answer": "قرية ← مدينة ← دولة ← قارة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-018",
+  "category": "order",
+  "level": "green",
+  "type": "order",
+  "question": "رتّبها بالترتيب (مراحل الدراسة)",
+  "items": [
+   "الروضة",
+   "الابتدائي",
+   "المتوسط",
+   "الثانوي"
+  ],
+  "answer": "الروضة ← الابتدائي ← المتوسط ← الثانوي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-019",
+  "category": "order",
+  "level": "green",
+  "type": "order",
+  "question": "رتّب من الأبطأ إلى الأسرع",
+  "items": [
+   "سلحفاة",
+   "إنسان",
+   "حصان",
+   "فهد"
+  ],
+  "answer": "سلحفاة ← إنسان ← حصان ← فهد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-020",
+  "category": "order",
+  "level": "green",
+  "type": "order",
+  "question": "رتّب من الأقل عجلات إلى الأكثر",
+  "items": [
+   "دراجة بعجلة واحدة",
+   "دراجة هوائية",
+   "دراجة ثلاثية",
+   "سيارة"
+  ],
+  "answer": "دراجة بعجلة واحدة ← دراجة هوائية ← دراجة ثلاثية ← سيارة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-021",
+  "category": "order",
+  "level": "blue",
+  "type": "order",
+  "question": "رتّب من الأقدم إلى الأحدث",
+  "items": [
+   "بناء الأهرامات",
+   "الإمبراطورية الرومانية",
+   "اكتشاف أمريكا",
+   "الحرب العالمية الأولى"
+  ],
+  "answer": "بناء الأهرامات ← الإمبراطورية الرومانية ← اكتشاف أمريكا ← الحرب العالمية الأولى",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-022",
+  "category": "order",
+  "level": "blue",
+  "type": "order",
+  "question": "رتّب الاختراعات من الأقدم إلى الأحدث",
+  "items": [
+   "المطبعة",
+   "المصباح الكهربائي",
+   "الطائرة",
+   "الإنترنت"
+  ],
+  "answer": "المطبعة ← المصباح الكهربائي ← الطائرة ← الإنترنت",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-023",
+  "category": "order",
+  "level": "blue",
+  "type": "order",
+  "question": "رتّب الكواكب من الأصغر إلى الأكبر",
+  "items": [
+   "عطارد",
+   "المريخ",
+   "الأرض",
+   "المشتري"
+  ],
+  "answer": "عطارد ← المريخ ← الأرض ← المشتري",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-024",
+  "category": "order",
+  "level": "blue",
+  "type": "order",
+  "question": "رتّب من الأكبر مساحة إلى الأصغر",
+  "items": [
+   "السعودية",
+   "عُمان",
+   "الإمارات",
+   "الكويت"
+  ],
+  "answer": "السعودية ← عُمان ← الإمارات ← الكويت",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-025",
+  "category": "order",
+  "level": "blue",
+  "type": "order",
+  "question": "رتّب من الأكثر سكاناً إلى الأقل",
+  "items": [
+   "مصر",
+   "العراق",
+   "الكويت",
+   "البحرين"
+  ],
+  "answer": "مصر ← العراق ← الكويت ← البحرين",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-026",
+  "category": "order",
+  "level": "blue",
+  "type": "order",
+  "question": "رتّب حسب سنة الإطلاق من الأقدم",
+  "items": [
+   "فيسبوك",
+   "يوتيوب",
+   "آيفون",
+   "إنستغرام"
+  ],
+  "answer": "فيسبوك ← يوتيوب ← آيفون ← إنستغرام",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-027",
+  "category": "order",
+  "level": "blue",
+  "type": "order",
+  "question": "رتّب حسب سنة استضافة كأس العالم من الأقدم",
+  "items": [
+   "كوريا واليابان",
+   "جنوب أفريقيا",
+   "روسيا",
+   "قطر"
+  ],
+  "answer": "كوريا واليابان ← جنوب أفريقيا ← روسيا ← قطر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-028",
+  "category": "order",
+  "level": "blue",
+  "type": "order",
+  "question": "رتّب من الأعلى إلى الأقل ارتفاعاً",
+  "items": [
+   "برج خليفة",
+   "برج شنغهاي",
+   "مبنى إمباير ستيت",
+   "برج إيفل"
+  ],
+  "answer": "برج خليفة ← برج شنغهاي ← مبنى إمباير ستيت ← برج إيفل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-029",
+  "category": "order",
+  "level": "blue",
+  "type": "order",
+  "question": "رتّب من الأثقل إلى الأخف",
+  "items": [
+   "الحوت الأزرق",
+   "الفيل",
+   "الحصان",
+   "الكلب"
+  ],
+  "answer": "الحوت الأزرق ← الفيل ← الحصان ← الكلب",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-030",
+  "category": "order",
+  "level": "blue",
+  "type": "order",
+  "question": "رتّب من الأقرب إلى الشمس",
+  "items": [
+   "المشتري",
+   "زحل",
+   "أورانوس",
+   "نبتون"
+  ],
+  "answer": "المشتري ← زحل ← أورانوس ← نبتون",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-031",
+  "category": "order",
+  "level": "blue",
+  "type": "order",
+  "question": "رتّبها بالترتيب (ألوان قوس قزح من الأعلى)",
+  "items": [
+   "الأحمر",
+   "البرتقالي",
+   "الأصفر",
+   "الأخضر"
+  ],
+  "answer": "الأحمر ← البرتقالي ← الأصفر ← الأخضر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-032",
+  "category": "order",
+  "level": "blue",
+  "type": "order",
+  "question": "رتّب حسب سنة قيام الدولة من الأقدم",
+  "items": [
+   "الأموية",
+   "العباسية",
+   "الفاطمية",
+   "العثمانية"
+  ],
+  "answer": "الأموية ← العباسية ← الفاطمية ← العثمانية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-033",
+  "category": "order",
+  "level": "blue",
+  "type": "order",
+  "question": "رتّب من الأخف إلى الأثقل",
+  "items": [
+   "ملليغرام",
+   "غرام",
+   "كيلوغرام",
+   "طن"
+  ],
+  "answer": "ملليغرام ← غرام ← كيلوغرام ← طن",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-034",
+  "category": "order",
+  "level": "blue",
+  "type": "order",
+  "question": "رتّب حسب عدد لاعبي الفريق في الملعب من الأقل",
+  "items": [
+   "التنس الفردي",
+   "كرة السلة",
+   "الكرة الطائرة",
+   "كرة القدم"
+  ],
+  "answer": "التنس الفردي ← كرة السلة ← الكرة الطائرة ← كرة القدم",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-035",
+  "category": "order",
+  "level": "blue",
+  "type": "order",
+  "question": "رتّب من الأقدم إلى الأحدث",
+  "items": [
+   "استقلال الكويت",
+   "قيام دولة الإمارات",
+   "تأسيس مجلس التعاون الخليجي",
+   "كأس العالم في قطر"
+  ],
+  "answer": "استقلال الكويت ← قيام دولة الإمارات ← تأسيس مجلس التعاون الخليجي ← كأس العالم في قطر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-036",
+  "category": "order",
+  "level": "blue",
+  "type": "order",
+  "question": "رتّب من الأصغر إلى الأكبر",
+  "items": [
+   "ذرّة",
+   "خلية",
+   "نملة",
+   "إنسان"
+  ],
+  "answer": "ذرّة ← خلية ← نملة ← إنسان",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-037",
+  "category": "order",
+  "level": "blue",
+  "type": "order",
+  "question": "رتّب من الأصغر إلى الأكبر",
+  "items": [
+   "V",
+   "X",
+   "L",
+   "C"
+  ],
+  "answer": "V ← X ← L ← C",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-038",
+  "category": "order",
+  "level": "blue",
+  "type": "order",
+  "question": "رتّب الاختراعات من الأقدم إلى الأحدث",
+  "items": [
+   "الهاتف",
+   "الراديو",
+   "التلفزيون",
+   "الهاتف المحمول"
+  ],
+  "answer": "الهاتف ← الراديو ← التلفزيون ← الهاتف المحمول",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-039",
+  "category": "order",
+  "level": "blue",
+  "type": "order",
+  "question": "رتّب المحيطات من الأكبر إلى الأصغر",
+  "items": [
+   "الهادئ",
+   "الأطلسي",
+   "الهندي",
+   "المتجمد الشمالي"
+  ],
+  "answer": "الهادئ ← الأطلسي ← الهندي ← المتجمد الشمالي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-040",
+  "category": "order",
+  "level": "blue",
+  "type": "order",
+  "question": "رتّب من الأصغر إلى الأكبر",
+  "items": [
+   "ربع",
+   "ثلث",
+   "نصف",
+   "ثلاثة أرباع"
+  ],
+  "answer": "ربع ← ثلث ← نصف ← ثلاثة أرباع",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-041",
+  "category": "order",
+  "level": "red",
+  "type": "order",
+  "question": "رتّب الجبال من الأعلى إلى الأقل",
+  "items": [
+   "إيفرست",
+   "أكونكاغوا",
+   "كليمنجارو",
+   "مون بلان"
+  ],
+  "answer": "إيفرست ← أكونكاغوا ← كليمنجارو ← مون بلان",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-042",
+  "category": "order",
+  "level": "red",
+  "type": "order",
+  "question": "رتّب من الأقدم إلى الأحدث",
+  "items": [
+   "سقوط غرناطة",
+   "افتتاح قناة السويس",
+   "الحرب العالمية الأولى",
+   "تأسيس جامعة الدول العربية"
+  ],
+  "answer": "سقوط غرناطة ← افتتاح قناة السويس ← الحرب العالمية الأولى ← تأسيس جامعة الدول العربية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-043",
+  "category": "order",
+  "level": "red",
+  "type": "order",
+  "question": "رتّب العملات من الأعلى قيمة إلى الأقل",
+  "items": [
+   "الدينار الكويتي",
+   "الدينار البحريني",
+   "الريال العُماني",
+   "الجنيه الإسترليني"
+  ],
+  "answer": "الدينار الكويتي ← الدينار البحريني ← الريال العُماني ← الجنيه الإسترليني",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-044",
+  "category": "order",
+  "level": "red",
+  "type": "order",
+  "question": "رتّب من الأكبر مساحة إلى الأصغر",
+  "items": [
+   "روسيا",
+   "كندا",
+   "البرازيل",
+   "أستراليا"
+  ],
+  "answer": "روسيا ← كندا ← البرازيل ← أستراليا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-045",
+  "category": "order",
+  "level": "red",
+  "type": "order",
+  "question": "رتّب الدول العربية من الأكبر مساحة إلى الأصغر",
+  "items": [
+   "الجزائر",
+   "السعودية",
+   "السودان",
+   "ليبيا"
+  ],
+  "answer": "الجزائر ← السعودية ← السودان ← ليبيا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-046",
+  "category": "order",
+  "level": "red",
+  "type": "order",
+  "question": "رتّب المعارك من الأقدم إلى الأحدث",
+  "items": [
+   "حطين",
+   "سقوط بغداد",
+   "عين جالوت",
+   "فتح القسطنطينية"
+  ],
+  "answer": "حطين ← سقوط بغداد ← عين جالوت ← فتح القسطنطينية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-047",
+  "category": "order",
+  "level": "red",
+  "type": "order",
+  "question": "رتّب حسب العدد الذري من الأصغر",
+  "items": [
+   "الأكسجين",
+   "الصوديوم",
+   "الحديد",
+   "الذهب"
+  ],
+  "answer": "الأكسجين ← الصوديوم ← الحديد ← الذهب",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-048",
+  "category": "order",
+  "level": "red",
+  "type": "order",
+  "question": "رتّب من الأكثر سكاناً إلى الأقل",
+  "items": [
+   "إندونيسيا",
+   "البرازيل",
+   "اليابان",
+   "ألمانيا"
+  ],
+  "answer": "إندونيسيا ← البرازيل ← اليابان ← ألمانيا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-049",
+  "category": "order",
+  "level": "red",
+  "type": "order",
+  "question": "رتّب الكواكب من الأكبر إلى الأصغر",
+  "items": [
+   "المشتري",
+   "زحل",
+   "أورانوس",
+   "نبتون"
+  ],
+  "answer": "المشتري ← زحل ← أورانوس ← نبتون",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-050",
+  "category": "order",
+  "level": "red",
+  "type": "order",
+  "question": "رتّب من الأقدم إلى الأحدث",
+  "items": [
+   "السومريون",
+   "الإمبراطورية الرومانية",
+   "الدولة العباسية",
+   "الدولة العثمانية"
+  ],
+  "answer": "السومريون ← الإمبراطورية الرومانية ← الدولة العباسية ← الدولة العثمانية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-051",
+  "category": "order",
+  "level": "red",
+  "type": "order",
+  "question": "رتّب حسب متوسط العمر من الأطول",
+  "items": [
+   "السلحفاة العملاقة",
+   "الإنسان",
+   "الكلب",
+   "الفأر"
+  ],
+  "answer": "السلحفاة العملاقة ← الإنسان ← الكلب ← الفأر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-052",
+  "category": "order",
+  "level": "red",
+  "type": "order",
+  "question": "رتّب من الأسرع إلى الأبطأ",
+  "items": [
+   "الضوء",
+   "الصوت",
+   "الطائرة التجارية",
+   "السيارة"
+  ],
+  "answer": "الضوء ← الصوت ← الطائرة التجارية ← السيارة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-053",
+  "category": "order",
+  "level": "red",
+  "type": "order",
+  "question": "رتّب حسب سنة استضافة كأس العالم من الأقدم",
+  "items": [
+   "الأوروغواي",
+   "السويد",
+   "الأرجنتين",
+   "روسيا"
+  ],
+  "answer": "الأوروغواي ← السويد ← الأرجنتين ← روسيا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-054",
+  "category": "order",
+  "level": "red",
+  "type": "order",
+  "question": "رتّب حسب سنة التأسيس من الأقدم",
+  "items": [
+   "مايكروسوفت",
+   "آبل",
+   "أمازون",
+   "قوقل"
+  ],
+  "answer": "مايكروسوفت ← آبل ← أمازون ← قوقل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-055",
+  "category": "order",
+  "level": "red",
+  "type": "order",
+  "question": "رتّب المدن السعودية من الأكثر سكاناً",
+  "items": [
+   "الرياض",
+   "جدة",
+   "مكة المكرمة",
+   "المدينة المنورة"
+  ],
+  "answer": "الرياض ← جدة ← مكة المكرمة ← المدينة المنورة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-056",
+  "category": "order",
+  "level": "red",
+  "type": "order",
+  "question": "رتّب الأنهار من الأطول إلى الأقصر",
+  "items": [
+   "النيل",
+   "الكونغو",
+   "الفرات",
+   "دجلة"
+  ],
+  "answer": "النيل ← الكونغو ← الفرات ← دجلة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-057",
+  "category": "order",
+  "level": "red",
+  "type": "order",
+  "question": "رتّب حسب أقصى سرعة من الأسرع",
+  "items": [
+   "الصقر الشاهين",
+   "الفهد",
+   "الحصان",
+   "الإنسان"
+  ],
+  "answer": "الصقر الشاهين ← الفهد ← الحصان ← الإنسان",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-058",
+  "category": "order",
+  "level": "red",
+  "type": "order",
+  "question": "رتّب من الأقدم إلى الأحدث",
+  "items": [
+   "هبوط الإنسان على القمر",
+   "سقوط جدار برلين",
+   "أول آيفون",
+   "كأس العالم في قطر"
+  ],
+  "answer": "هبوط الإنسان على القمر ← سقوط جدار برلين ← أول آيفون ← كأس العالم في قطر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-059",
+  "category": "order",
+  "level": "red",
+  "type": "order",
+  "question": "رتّب دول الخليج من الأكثر سكاناً إلى الأقل",
+  "items": [
+   "السعودية",
+   "الإمارات",
+   "عُمان",
+   "قطر"
+  ],
+  "answer": "السعودية ← الإمارات ← عُمان ← قطر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "order-060",
+  "category": "order",
+  "level": "red",
+  "type": "order",
+  "question": "رتّب حسب البُعد عن الكويت من الأقرب",
+  "items": [
+   "الرياض",
+   "القاهرة",
+   "لندن",
+   "طوكيو"
+  ],
+  "answer": "الرياض ← القاهرة ← لندن ← طوكيو",
+  "source": "claude-draft",
+  "license": "own"
+ }
+]

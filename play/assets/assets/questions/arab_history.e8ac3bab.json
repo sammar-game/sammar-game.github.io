@@ -1,0 +1,602 @@
+[
+ {
+  "id": "arab_history-001",
+  "category": "arab_history",
+  "level": "green",
+  "type": "normal",
+  "question": "من بنى الأهرامات في مصر؟",
+  "answer": "المصريون القدماء / الفراعنة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-002",
+  "category": "arab_history",
+  "level": "green",
+  "type": "normal",
+  "question": "ما اسم المنطقة التي قامت فيها حضارات سومر وبابل بين نهرين؟",
+  "answer": "بلاد الرافدين / ما بين النهرين",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-003",
+  "category": "arab_history",
+  "level": "green",
+  "type": "normal",
+  "question": "ما اسم المدينة الأثرية المنحوتة في الصخر في الأردن؟",
+  "answer": "البتراء",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-004",
+  "category": "arab_history",
+  "level": "green",
+  "type": "normal",
+  "question": "من القائد الذي استعاد القدس من الصليبيين سنة 1187؟",
+  "answer": "صلاح الدين الأيوبي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-005",
+  "category": "arab_history",
+  "level": "green",
+  "type": "normal",
+  "question": "ما القناة التي تربط البحر الأحمر بالبحر المتوسط؟",
+  "answer": "قناة السويس",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-006",
+  "category": "arab_history",
+  "level": "green",
+  "type": "normal",
+  "question": "ما اسم الطريق التجاري القديم الذي ربط الصين بالعالم العربي؟",
+  "answer": "طريق الحرير",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-007",
+  "category": "arab_history",
+  "level": "green",
+  "type": "normal",
+  "question": "من الرحّالة المغربي الذي جاب العالم في القرن الرابع عشر؟",
+  "answer": "ابن بطوطة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-008",
+  "category": "arab_history",
+  "level": "green",
+  "type": "normal",
+  "question": "من العالم الذي يُنسب إليه علم الجبر؟",
+  "answer": "الخوارزمي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-009",
+  "category": "arab_history",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة الدولة الأموية؟",
+  "answer": "دمشق",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-010",
+  "category": "arab_history",
+  "level": "green",
+  "type": "normal",
+  "question": "من القائد الذي عبر إلى الأندلس سنة 711 وسُمّي مضيق باسمه؟",
+  "answer": "طارق بن زياد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-011",
+  "category": "arab_history",
+  "level": "blue",
+  "type": "normal",
+  "question": "أي مدينة بناها أبو جعفر المنصور عاصمةً للدولة العباسية؟",
+  "answer": "بغداد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-012",
+  "category": "arab_history",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم ملكة تدمر التي تحدّت روما؟",
+  "answer": "زنوبيا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-013",
+  "category": "arab_history",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم أشهر كتاب لابن خلدون؟",
+  "answer": "المقدمة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-014",
+  "category": "arab_history",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي مدينة إسبانية يقع قصر الحمراء؟",
+  "answer": "غرناطة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-015",
+  "category": "arab_history",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم المعركة التي هزم فيها صلاح الدين الصليبيين سنة 1187؟",
+  "answer": "حطين",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-016",
+  "category": "arab_history",
+  "level": "blue",
+  "type": "normal",
+  "question": "أي مدينة أسسها الفاطميون عاصمةً لهم في مصر؟",
+  "answer": "القاهرة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-017",
+  "category": "arab_history",
+  "level": "blue",
+  "type": "normal",
+  "question": "من مؤلف كتاب \"القانون في الطب\"؟",
+  "answer": "ابن سينا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-018",
+  "category": "arab_history",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم الحجر الذي ساعد على فك رموز الكتابة الهيروغليفية؟",
+  "answer": "حجر رشيد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-019",
+  "category": "arab_history",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم الملك البابلي المشهور بشريعته المكتوبة؟",
+  "answer": "حمورابي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-020",
+  "category": "arab_history",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم الدولة التي حكمت مصر والشام بعد الأيوبيين؟",
+  "answer": "المماليك",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-021",
+  "category": "arab_history",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي سنة سقطت غرناطة آخر ممالك الأندلس؟",
+  "answer": "1492",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-022",
+  "category": "arab_history",
+  "level": "red",
+  "type": "normal",
+  "question": "ما اسم المعركة التي أوقف فيها المماليك زحف المغول سنة 1260؟",
+  "answer": "عين جالوت",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-023",
+  "category": "arab_history",
+  "level": "red",
+  "type": "normal",
+  "question": "من العالم صاحب كتاب \"المناظر\" في علم الضوء؟",
+  "answer": "ابن الهيثم",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-024",
+  "category": "arab_history",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي سنة تأسست جامعة الدول العربية؟",
+  "answer": "1945",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-025",
+  "category": "arab_history",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي سنة افتُتحت قناة السويس للملاحة؟",
+  "answer": "1869",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-026",
+  "category": "arab_history",
+  "level": "red",
+  "type": "normal",
+  "question": "ما اسم المكتبة ومركز الترجمة الشهير في بغداد العباسية؟",
+  "answer": "بيت الحكمة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-027",
+  "category": "arab_history",
+  "level": "red",
+  "type": "normal",
+  "question": "من الفيلسوف الأندلسي الذي عرفته أوروبا باسم Averroes؟",
+  "answer": "ابن رشد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-028",
+  "category": "arab_history",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي سنة دخل العثمانيون القاهرة وأنهوا دولة المماليك؟",
+  "answer": "1517",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-029",
+  "category": "arab_history",
+  "level": "red",
+  "type": "normal",
+  "question": "ما اسم العاصمة الآشورية القديمة قرب الموصل اليوم؟",
+  "answer": "نينوى",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-030",
+  "category": "arab_history",
+  "level": "red",
+  "type": "normal",
+  "question": "من القائد القرطاجي الذي عبر جبال الألب بالفيلة؟",
+  "answer": "هانيبال / حنّبعل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-031",
+  "category": "arab_history",
+  "level": "green",
+  "type": "normal",
+  "question": "ما اسم الفرعون الشاب الذي اكتُشفت مقبرته كاملة عام 1922؟",
+  "answer": "توت عنخ آمون",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-032",
+  "category": "arab_history",
+  "level": "green",
+  "type": "normal",
+  "question": "ما اسم التمثال الضخم برأس إنسان وجسم أسد قرب الأهرامات؟",
+  "answer": "أبو الهول",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-033",
+  "category": "arab_history",
+  "level": "green",
+  "type": "normal",
+  "question": "في أي دولة تقع آثار قرطاج؟",
+  "answer": "تونس",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-034",
+  "category": "arab_history",
+  "level": "green",
+  "type": "normal",
+  "question": "ما المدينة العراقية القديمة الشهيرة بحدائقها المعلّقة؟",
+  "answer": "بابل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-035",
+  "category": "arab_history",
+  "level": "green",
+  "type": "normal",
+  "question": "ما اسم البحّار الشهير في حكايات ألف ليلة وليلة؟",
+  "answer": "السندباد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-036",
+  "category": "arab_history",
+  "level": "green",
+  "type": "normal",
+  "question": "من التي كانت تحكي حكايات ألف ليلة وليلة للملك شهريار؟",
+  "answer": "شهرزاد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-037",
+  "category": "arab_history",
+  "level": "green",
+  "type": "normal",
+  "question": "في أي دولة تقع مدينة تدمر الأثرية؟",
+  "answer": "سوريا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-038",
+  "category": "arab_history",
+  "level": "green",
+  "type": "normal",
+  "question": "ما اسم الكتابة المصرية القديمة بالرموز والصور؟",
+  "answer": "الهيروغليفية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-039",
+  "category": "arab_history",
+  "level": "green",
+  "type": "normal",
+  "question": "في أي دولة تقع مدينة الأقصر بمعابدها الفرعونية؟",
+  "answer": "مصر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-040",
+  "category": "arab_history",
+  "level": "green",
+  "type": "normal",
+  "question": "ما المدينة المغربية الملقّبة بالحمراء وفيها ساحة جامع الفنا؟",
+  "answer": "مراكش",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-041",
+  "category": "arab_history",
+  "level": "blue",
+  "type": "normal",
+  "question": "من العالم الأندلسي الذي حاول الطيران بجناحين؟",
+  "answer": "عباس بن فرناس",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-042",
+  "category": "arab_history",
+  "level": "blue",
+  "type": "normal",
+  "question": "أي حضارة قديمة اخترعت الكتابة المسمارية؟",
+  "answer": "السومريون",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-043",
+  "category": "arab_history",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي دولة حكم الخليفة هارون الرشيد؟",
+  "answer": "الدولة العباسية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-044",
+  "category": "arab_history",
+  "level": "blue",
+  "type": "normal",
+  "question": "من العالم الذي يُلقّب بأبي الكيمياء عند العرب؟",
+  "answer": "جابر بن حيان",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-045",
+  "category": "arab_history",
+  "level": "blue",
+  "type": "normal",
+  "question": "أي أسرة حكمت الأندلس من قرطبة؟",
+  "answer": "الأمويون",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-046",
+  "category": "arab_history",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما عاصمة الأندلس في عهد الأمويين؟",
+  "answer": "قرطبة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-047",
+  "category": "arab_history",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم الملكة المصرية التي ارتبط اسمها بيوليوس قيصر ومارك أنطونيو؟",
+  "answer": "كليوباترا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-048",
+  "category": "arab_history",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم الفرعون الذي بُني له الهرم الأكبر في الجيزة؟",
+  "answer": "خوفو",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-049",
+  "category": "arab_history",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم المملكة اليمنية القديمة التي اشتهرت بسد مأرب؟",
+  "answer": "سبأ",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-050",
+  "category": "arab_history",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما المدينة التي أسسها الإسكندر الأكبر في مصر؟",
+  "answer": "الإسكندرية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-051",
+  "category": "arab_history",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي سنة سقطت بغداد على يد المغول؟",
+  "answer": "1258",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-052",
+  "category": "arab_history",
+  "level": "red",
+  "type": "normal",
+  "question": "من الطبيب الأندلسي الذي يُلقّب بأبي الجراحة؟",
+  "answer": "الزهراوي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-053",
+  "category": "arab_history",
+  "level": "red",
+  "type": "normal",
+  "question": "من الجغرافي الذي رسم خريطة العالم لملك صقلية روجر الثاني؟",
+  "answer": "الإدريسي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-054",
+  "category": "arab_history",
+  "level": "red",
+  "type": "normal",
+  "question": "من السلطان المملوكي الذي قاد المسلمين في معركة عين جالوت؟",
+  "answer": "قطز",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-055",
+  "category": "arab_history",
+  "level": "red",
+  "type": "normal",
+  "question": "من الملّاح العربي الملقّب بأسد البحار؟",
+  "answer": "أحمد بن ماجد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-056",
+  "category": "arab_history",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي سنة قامت ثورة 23 يوليو في مصر؟",
+  "answer": "1952",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-057",
+  "category": "arab_history",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي سنة أُمّمت قناة السويس؟",
+  "answer": "1956",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-058",
+  "category": "arab_history",
+  "level": "red",
+  "type": "normal",
+  "question": "ما اسم الاتفاقية التي قسّمت المشرق العربي بين بريطانيا وفرنسا عام 1916؟",
+  "answer": "سايكس بيكو",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-059",
+  "category": "arab_history",
+  "level": "red",
+  "type": "normal",
+  "question": "أي شعب قديم أسس مدينة قرطاج؟",
+  "answer": "الفينيقيون",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "arab_history-060",
+  "category": "arab_history",
+  "level": "red",
+  "type": "normal",
+  "question": "من المؤرخ صاحب كتاب «مروج الذهب»؟",
+  "answer": "المسعودي",
+  "source": "claude-draft",
+  "license": "own"
+ }
+]

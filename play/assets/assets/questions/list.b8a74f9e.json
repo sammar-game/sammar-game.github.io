@@ -1,0 +1,602 @@
+[
+ {
+  "id": "list-001",
+  "category": "list",
+  "level": "green",
+  "type": "list",
+  "question": "عدّد 5 دول عربية",
+  "answer": "السعودية، الكويت، مصر، المغرب، الأردن، العراق، الجزائر، تونس، لبنان، عُمان، قطر، البحرين، الإمارات",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-002",
+  "category": "list",
+  "level": "green",
+  "type": "list",
+  "question": "عدّد 5 ألوان",
+  "answer": "أحمر، أزرق، أخضر، أصفر، أسود، أبيض، برتقالي، بنفسجي، وردي، بني، رمادي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-003",
+  "category": "list",
+  "level": "green",
+  "type": "list",
+  "question": "عدّد 5 حيوانات تعيش في البحر",
+  "answer": "الحوت، الدلفين، القرش، الأخطبوط، السلحفاة البحرية، قنديل البحر، الحبّار، الفقمة، نجم البحر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-004",
+  "category": "list",
+  "level": "green",
+  "type": "list",
+  "question": "عدّد 5 فواكه",
+  "answer": "تفاح، موز، برتقال، عنب، مانجو، فراولة، رمان، بطيخ، كيوي، أناناس، خوخ",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-005",
+  "category": "list",
+  "level": "green",
+  "type": "list",
+  "question": "عدّد 5 أيام من أيام الأسبوع",
+  "answer": "السبت، الأحد، الاثنين، الثلاثاء، الأربعاء، الخميس، الجمعة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-006",
+  "category": "list",
+  "level": "green",
+  "type": "list",
+  "question": "عدّد 5 أشياء تجدها في المطبخ",
+  "answer": "ثلاجة، فرن، صحن، ملعقة، سكين، قِدر، كوب، خلّاط، غسالة صحون، مقلاة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-007",
+  "category": "list",
+  "level": "green",
+  "type": "list",
+  "question": "عدّد 5 مهن",
+  "answer": "طبيب، معلّم، مهندس، طيّار، شرطي، محامي، نجّار، طبّاخ، ممرّض، مزارع",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-008",
+  "category": "list",
+  "level": "green",
+  "type": "list",
+  "question": "عدّد 5 حيوانات في المزرعة",
+  "answer": "بقرة، خروف، ماعز، دجاجة، حصان، حمار، بطة، جمل، أرنب، ديك",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-009",
+  "category": "list",
+  "level": "green",
+  "type": "list",
+  "question": "عدّد 5 أجزاء من جسم الإنسان",
+  "answer": "رأس، يد، رجل، عين، أنف، أذن، فم، كتف، ركبة، إصبع",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-010",
+  "category": "list",
+  "level": "green",
+  "type": "list",
+  "question": "عدّد 5 رياضات",
+  "answer": "كرة القدم، كرة السلة، كرة الطائرة، التنس، السباحة، الجري، الملاكمة، الكاراتيه، الغولف، ركوب الخيل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-011",
+  "category": "list",
+  "level": "blue",
+  "type": "list",
+  "question": "عدّد 5 عواصم عربية",
+  "answer": "الرياض، الكويت، القاهرة، الدوحة، مسقط، المنامة، أبوظبي، عمّان، بيروت، بغداد، الرباط، تونس، الجزائر، دمشق",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-012",
+  "category": "list",
+  "level": "blue",
+  "type": "list",
+  "question": "عدّد 5 كواكب في المجموعة الشمسية",
+  "answer": "عطارد، الزهرة، الأرض، المريخ، المشتري، زحل، أورانوس، نبتون",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-013",
+  "category": "list",
+  "level": "blue",
+  "type": "list",
+  "question": "عدّد 5 دول أوروبية",
+  "answer": "فرنسا، ألمانيا، إيطاليا، إسبانيا، بريطانيا، البرتغال، هولندا، بلجيكا، سويسرا، السويد، اليونان، النمسا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-014",
+  "category": "list",
+  "level": "blue",
+  "type": "list",
+  "question": "عدّد 5 أنواع من الخضار",
+  "answer": "طماطم، خيار، جزر، بطاطس، بصل، باذنجان، كوسا، فلفل، خس، بروكلي، ملفوف",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-015",
+  "category": "list",
+  "level": "blue",
+  "type": "list",
+  "question": "عدّد 5 لاعبي كرة قدم عرب مشهورين",
+  "answer": "محمد صلاح، رياض محرز، أشرف حكيمي، ياسين بونو، حكيم زياش، سامي الجابر، ماجد عبدالله، سالم الدوسري، جاسم يعقوب، بشار عبدالله",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-016",
+  "category": "list",
+  "level": "blue",
+  "type": "list",
+  "question": "عدّد 5 شركات سيارات",
+  "answer": "تويوتا، نيسان، مرسيدس، بي إم دبليو، فورد، هيونداي، كيا، لكزس، شفروليه، فيراري، هوندا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-017",
+  "category": "list",
+  "level": "blue",
+  "type": "list",
+  "question": "عدّد 5 أدوات مدرسية",
+  "answer": "قلم، دفتر، مسطرة، ممحاة، مبراة، حقيبة، كتاب، فرجار، ألوان، آلة حاسبة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-018",
+  "category": "list",
+  "level": "blue",
+  "type": "list",
+  "question": "عدّد 5 حيوانات تعيش في الصحراء",
+  "answer": "الجمل، الضب، العقرب، الثعلب، الغزال، الأفعى، الجربوع، المها، الوبر، الصقر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-019",
+  "category": "list",
+  "level": "blue",
+  "type": "list",
+  "question": "عدّد 5 تطبيقات في الهاتف",
+  "answer": "واتساب، سناب شات، إنستغرام، تيك توك، يوتيوب، إكس (تويتر)، تيليغرام، فيسبوك، خرائط قوقل، نتفليكس",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-020",
+  "category": "list",
+  "level": "blue",
+  "type": "list",
+  "question": "عدّد 5 مدن سعودية",
+  "answer": "الرياض، جدة، مكة، المدينة، الدمام، الطائف، أبها، تبوك، الخبر، بريدة، حائل، جازان",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-021",
+  "category": "list",
+  "level": "red",
+  "type": "list",
+  "question": "عدّد 5 دول أفريقية غير عربية",
+  "answer": "نيجيريا، كينيا، إثيوبيا، جنوب أفريقيا، غانا، السنغال، الكاميرون، تنزانيا، أوغندا، مالي، أنغولا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-022",
+  "category": "list",
+  "level": "red",
+  "type": "list",
+  "question": "عدّد 5 معادن (فلزات)",
+  "answer": "حديد، ذهب، فضة، نحاس، ألومنيوم، زنك، رصاص، قصدير، نيكل، بلاتين",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-023",
+  "category": "list",
+  "level": "red",
+  "type": "list",
+  "question": "عدّد 5 دول في أمريكا الجنوبية",
+  "answer": "البرازيل، الأرجنتين، تشيلي، كولومبيا، بيرو، فنزويلا، الإكوادور، بوليفيا، الأوروغواي، الباراغواي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-024",
+  "category": "list",
+  "level": "red",
+  "type": "list",
+  "question": "عدّد 5 بحار",
+  "answer": "البحر الأحمر، المتوسط، بحر العرب، البحر الأسود، بحر قزوين، بحر البلطيق، بحر الشمال، الكاريبي، بحر الصين الجنوبي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-025",
+  "category": "list",
+  "level": "red",
+  "type": "list",
+  "question": "عدّد 5 أنهار في العالم",
+  "answer": "النيل، الفرات، دجلة، الأمازون، المسيسيبي، الدانوب، الراين، الغانج، اليانغتسي، الفولغا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-026",
+  "category": "list",
+  "level": "red",
+  "type": "list",
+  "question": "عدّد 5 شعراء عرب",
+  "answer": "المتنبي، امرؤ القيس، عنترة، أحمد شوقي، نزار قباني، محمود درويش، أبو تمام، البحتري، جرير، الفرزدق، أبو العلاء المعري",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-027",
+  "category": "list",
+  "level": "red",
+  "type": "list",
+  "question": "عدّد 5 عواصم أوروبية",
+  "answer": "باريس، لندن، برلين، روما، مدريد، لشبونة، أثينا، فيينا، أمستردام، بروكسل، موسكو، ستوكهولم",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-028",
+  "category": "list",
+  "level": "red",
+  "type": "list",
+  "question": "عدّد 5 أعضاء داخل جسم الإنسان",
+  "answer": "القلب، الرئتان، الكبد، الكلى، المعدة، الدماغ، الأمعاء، الطحال، البنكرياس، المرارة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-029",
+  "category": "list",
+  "level": "red",
+  "type": "list",
+  "question": "عدّد 5 آلات موسيقية",
+  "answer": "العود، القانون، الناي، الكمان، البيانو، الطبل، الغيتار، الرق، الطبلة، الساكسفون، الترومبيت",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-030",
+  "category": "list",
+  "level": "red",
+  "type": "list",
+  "question": "عدّد 5 عواصم آسيوية غير عربية",
+  "answer": "طوكيو، بكين، نيودلهي، سيول، بانكوك، جاكرتا، كوالالمبور، مانيلا، طهران، إسلام آباد، هانوي، كابول",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-031",
+  "category": "list",
+  "level": "green",
+  "type": "list",
+  "question": "عدّد 5 حيوانات مفترسة",
+  "answer": "أسد، نمر، فهد، ذئب، دب، ضبع، تمساح، قرش، نمر أرقط",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-032",
+  "category": "list",
+  "level": "green",
+  "type": "list",
+  "question": "عدّد 5 أشياء في غرفة النوم",
+  "answer": "سرير، مخدة، دولاب، مرآة، بطانية، ستارة، أباجورة، سجادة، تسريحة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-033",
+  "category": "list",
+  "level": "green",
+  "type": "list",
+  "question": "عدّد 5 وسائل نقل",
+  "answer": "سيارة، طيارة، قطار، باص، سفينة، دراجة، دراجة نارية، تاكسي، مترو، قارب",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-034",
+  "category": "list",
+  "level": "green",
+  "type": "list",
+  "question": "عدّد 5 ملابس",
+  "answer": "ثوب، قميص، بنطلون، جاكيت، غترة، فستان، جوارب، حذاء، عباءة، تنورة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-035",
+  "category": "list",
+  "level": "green",
+  "type": "list",
+  "question": "عدّد 5 طيور",
+  "answer": "صقر، حمامة، عصفور، نسر، بومة، ببغاء، غراب، نعامة، بطريق، طاووس",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-036",
+  "category": "list",
+  "level": "green",
+  "type": "list",
+  "question": "عدّد 5 حلويات",
+  "answer": "كنافة، بقلاوة، كيك، آيس كريم، شوكولاتة، لقيمات، بسبوسة، أم علي، دونات",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-037",
+  "category": "list",
+  "level": "green",
+  "type": "list",
+  "question": "عدّد 5 أشياء لونها أحمر",
+  "answer": "طماطم، فراولة، ورد، تفاح، فلفل أحمر، كرز، إشارة المرور، الدم، الرمان",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-038",
+  "category": "list",
+  "level": "green",
+  "type": "list",
+  "question": "عدّد 5 أشياء تطير",
+  "answer": "طيارة، طائر، فراشة، نحلة، بالون، طائرة ورقية، صاروخ، هليكوبتر، ذبابة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-039",
+  "category": "list",
+  "level": "green",
+  "type": "list",
+  "question": "عدّد 5 أشياء في الحمّام",
+  "answer": "صابون، فرشاة أسنان، معجون، شامبو، منشفة، مرآة، مشط، دش",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-040",
+  "category": "list",
+  "level": "green",
+  "type": "list",
+  "question": "عدّد 5 ألعاب أطفال",
+  "answer": "كرة، دمية، دراجة، مكعبات، أرجوحة، بازل، سيارة لعبة، طائرة ورقية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-041",
+  "category": "list",
+  "level": "blue",
+  "type": "list",
+  "question": "عدّد 5 دول آسيوية",
+  "answer": "الصين، اليابان، الهند، كوريا، تايلاند، إندونيسيا، ماليزيا، الفلبين، فيتنام، باكستان",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-042",
+  "category": "list",
+  "level": "blue",
+  "type": "list",
+  "question": "عدّد 5 إمارات من دولة الإمارات",
+  "answer": "أبوظبي، دبي، الشارقة، عجمان، أم القيوين، رأس الخيمة، الفجيرة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-043",
+  "category": "list",
+  "level": "blue",
+  "type": "list",
+  "question": "عدّد 5 أنواع من الأسماك",
+  "answer": "هامور، زبيدي، سالمون، تونة، سردين، شعري، كنعد، صافي، بلطي، ميد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-044",
+  "category": "list",
+  "level": "blue",
+  "type": "list",
+  "question": "عدّد 5 محافظات كويتية",
+  "answer": "العاصمة، حولي، الفروانية، الأحمدي، الجهراء، مبارك الكبير",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-045",
+  "category": "list",
+  "level": "blue",
+  "type": "list",
+  "question": "عدّد 5 لغات غير العربية",
+  "answer": "الإنجليزية، الفرنسية، الإسبانية، الصينية، الهندية، الألمانية، اليابانية، الروسية، التركية، الفارسية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-046",
+  "category": "list",
+  "level": "blue",
+  "type": "list",
+  "question": "عدّد 5 قارات",
+  "answer": "آسيا، أفريقيا، أوروبا، أمريكا الشمالية، أمريكا الجنوبية، أستراليا، أنتاركتيكا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-047",
+  "category": "list",
+  "level": "blue",
+  "type": "list",
+  "question": "عدّد 5 أندية كرة قدم أوروبية",
+  "answer": "ريال مدريد، برشلونة، ليفربول، مانشستر يونايتد، بايرن ميونخ، يوفنتوس، باريس سان جيرمان، تشيلسي، أرسنال، ميلان",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-048",
+  "category": "list",
+  "level": "blue",
+  "type": "list",
+  "question": "عدّد 5 أنواع من المكسرات",
+  "answer": "لوز، فستق، كاجو، جوز، بندق، فول سوداني، جوز الهند، بذر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-049",
+  "category": "list",
+  "level": "blue",
+  "type": "list",
+  "question": "عدّد 5 بهارات",
+  "answer": "هيل، كمون، كركم، فلفل أسود، قرفة، زعفران، قرنفل، زنجبيل، بابريكا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-050",
+  "category": "list",
+  "level": "blue",
+  "type": "list",
+  "question": "عدّد 5 شركات هواتف",
+  "answer": "آبل، سامسونج، هواوي، شاومي، نوكيا، أوبو، سوني، قوقل، ون بلس",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-051",
+  "category": "list",
+  "level": "red",
+  "type": "list",
+  "question": "عدّد 5 عواصم أفريقية",
+  "answer": "القاهرة، نيروبي، أديس أبابا، أبوجا، أكرا، داكار، الخرطوم، الرباط، تونس، كيغالي، لواندا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-052",
+  "category": "list",
+  "level": "red",
+  "type": "list",
+  "question": "عدّد 5 دول تحدّ السعودية",
+  "answer": "الأردن، العراق، الكويت، قطر، الإمارات، عُمان، اليمن، البحرين (بحراً)",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-053",
+  "category": "list",
+  "level": "red",
+  "type": "list",
+  "question": "عدّد 5 عناصر كيميائية غازية",
+  "answer": "هيدروجين، هيليوم، أكسجين، نيتروجين، نيون، أرغون، كلور، فلور، كريبتون",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-054",
+  "category": "list",
+  "level": "red",
+  "type": "list",
+  "question": "عدّد 5 عظام في جسم الإنسان",
+  "answer": "الجمجمة، الفك، الترقوة، القص، الأضلاع، العمود الفقري، الفخذ، الرضفة، الكعبرة، الزند",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-055",
+  "category": "list",
+  "level": "red",
+  "type": "list",
+  "question": "عدّد 5 رؤساء أمريكيين",
+  "answer": "جورج واشنطن، أبراهام لينكولن، روزفلت، كينيدي، نيكسون، ريغان، بوش، كلينتون، أوباما، ترامب، بايدن",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-056",
+  "category": "list",
+  "level": "red",
+  "type": "list",
+  "question": "عدّد 5 لاعبين فازوا بالكرة الذهبية",
+  "answer": "ميسي، كريستيانو رونالدو، زيدان، رونالدينيو، كاكا، مودريتش، بنزيما، رونالدو البرازيلي، فيغو، كانافارو",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-057",
+  "category": "list",
+  "level": "red",
+  "type": "list",
+  "question": "عدّد 5 علماء مشهورين",
+  "answer": "نيوتن، أينشتاين، غاليليو، داروين، ماري كوري، ابن سينا، الخوارزمي، ابن الهيثم، أديسون، تسلا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-058",
+  "category": "list",
+  "level": "red",
+  "type": "list",
+  "question": "عدّد 5 دول في حوض نهر النيل",
+  "answer": "مصر، السودان، جنوب السودان، إثيوبيا، أوغندا، كينيا، تنزانيا، رواندا، بوروندي، الكونغو الديمقراطية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-059",
+  "category": "list",
+  "level": "red",
+  "type": "list",
+  "question": "عدّد 5 أفلام ديزني",
+  "answer": "الأسد الملك، علاء الدين، ملكة الثلج، الجميلة والوحش، سندريلا، موانا، حورية البحر الصغيرة، بينوكيو، دامبو",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "list-060",
+  "category": "list",
+  "level": "red",
+  "type": "list",
+  "question": "عدّد 5 أشهر من الأشهر الهجرية",
+  "answer": "محرم، صفر، ربيع الأول، ربيع الآخر، جمادى الأولى، جمادى الآخرة، رجب، شعبان، رمضان، شوال، ذو القعدة، ذو الحجة",
+  "source": "claude-draft",
+  "license": "own"
+ }
+]

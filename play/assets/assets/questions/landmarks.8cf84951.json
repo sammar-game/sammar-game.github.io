@@ -1,0 +1,942 @@
+[
+ {
+  "id": "wd-site-Q54898",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد سان كريستوبال دي لا لاغونا؟",
+  "answer": "إسبانيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q47721",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد برامبانان؟",
+  "answer": "إندونيسيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q189616",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد مغارات إلورا؟",
+  "answer": "الهند",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q61750",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد تيواناكو؟",
+  "answer": "بوليفيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q48435",
+  "category": "landmarks",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي دولة نجد ساغرادا فاميليا؟",
+  "answer": "إسبانيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q351",
+  "category": "landmarks",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي دولة نجد متنزه يلوستون الوطني؟",
+  "answer": "الولايات المتحدة",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q191763",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد ضريح إيتسوكوشيما؟",
+  "answer": "اليابان",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q188754",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد هيميجي-جو؟",
+  "answer": "اليابان",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q188938",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد جربة؟",
+  "answer": "تونس",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q189849",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد بحيرات بليتفيتش؟",
+  "answer": "كرواتيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q2028",
+  "category": "landmarks",
+  "level": "green",
+  "type": "normal",
+  "question": "في أي دولة نجد فيرونا؟",
+  "answer": "إيطاليا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q274131",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد حديقة إيفرغلاديس الوطنية؟",
+  "answer": "الولايات المتحدة",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q57357",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد سور هادريان؟",
+  "answer": "المملكة المتحدة",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q190048",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد طاسيلي ناجر؟",
+  "answer": "الجزائر",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q66485",
+  "category": "landmarks",
+  "level": "green",
+  "type": "normal",
+  "question": "في أي دولة نجد جيبور؟",
+  "answer": "الهند",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q190128",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد خليج ها لونج؟",
+  "answer": "فيتنام",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q189648",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد مقبرة همايون؟",
+  "answer": "الهند",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q487070",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد ديساو؟",
+  "answer": "ألمانيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q2946",
+  "category": "landmarks",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي دولة نجد قصر فرساي؟",
+  "answer": "فرنسا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q192522",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد كاتال هويوك؟",
+  "answer": "تركيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q192493",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد جزيرة روبن؟",
+  "answer": "جنوب إفريقيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q203197",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد كاندي؟",
+  "answer": "سريلانكا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q2900",
+  "category": "landmarks",
+  "level": "green",
+  "type": "normal",
+  "question": "في أي دولة نجد كيتو؟",
+  "answer": "الإكوادور",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q192518",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد شبام؟",
+  "answer": "اليمن",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q80344",
+  "category": "landmarks",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي دولة نجد جبل أوليمبوس؟",
+  "answer": "اليونان",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q190165",
+  "category": "landmarks",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي دولة نجد لوانغ برابانغ؟",
+  "answer": "لاوس",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q3551",
+  "category": "landmarks",
+  "level": "green",
+  "type": "normal",
+  "question": "في أي دولة نجد الرباط؟",
+  "answer": "المغرب",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q4176",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد كاتدرائية كولونيا؟",
+  "answer": "ألمانيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q4513",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد معبد مهابودهي؟",
+  "answer": "الهند",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q192764",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد حديقة كازيرانجا الوطنية؟",
+  "answer": "الهند",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q5513",
+  "category": "landmarks",
+  "level": "green",
+  "type": "normal",
+  "question": "في أي دولة نجد بحيرة بيقال؟",
+  "answer": "روسيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q193325",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد مرو الشاهجان؟",
+  "answer": "تركمانستان",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q62378",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد برج لندن؟",
+  "answer": "المملكة المتحدة",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q4527",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد غاتس الغربية؟",
+  "answer": "الهند",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q200200",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد آشور؟",
+  "answer": "العراق",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q214944",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد غوبيكلي تيبي؟",
+  "answer": "تركيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q106187",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد ممر العمالقة؟",
+  "answer": "المملكة المتحدة",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q131198",
+  "category": "landmarks",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي دولة نجد جزيرة هيرد وجزر ماكدونالد؟",
+  "answer": "أستراليا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q216059",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد جبل تاي؟",
+  "answer": "الصين",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q223589",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد حديقة فيرونغا الوطنية؟",
+  "answer": "جمهورية الكونغو الديمقراطية",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q5747",
+  "category": "landmarks",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي دولة نجد تدمر؟",
+  "answer": "سوريا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q216243",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد نالندة؟",
+  "answer": "الهند",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q5724",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد أنرادبورة؟",
+  "answer": "سريلانكا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q235004",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد فيغان؟",
+  "answer": "الفلبين",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q5832",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد أكسوم؟",
+  "answer": "إثيوبيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q125445",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد معبد السماء؟",
+  "answer": "الصين",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q231140",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد قبة غنباكو؟",
+  "answer": "اليابان",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q129072",
+  "category": "landmarks",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي دولة نجد تخت جمشيد؟",
+  "answer": "إيران",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q5788",
+  "category": "landmarks",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي دولة نجد البتراء؟",
+  "answer": "الأردن",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q569766",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد شهرسبز؟",
+  "answer": "أوزبكستان",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q120730",
+  "category": "landmarks",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي دولة نجد كيوتو؟",
+  "answer": "اليابان",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q5725",
+  "category": "landmarks",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي دولة نجد موهينجو دارو؟",
+  "answer": "باكستان",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q173532",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد جبيل؟",
+  "answer": "لبنان",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q133575",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد كهف ألتاميرا؟",
+  "answer": "إسبانيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q5859",
+  "category": "landmarks",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي دولة نجد تشيتشن إيتزا؟",
+  "answer": "المكسيك",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q7343",
+  "category": "landmarks",
+  "level": "green",
+  "type": "normal",
+  "question": "في أي دولة نجد الحيد المرجاني العظيم؟",
+  "answer": "أستراليا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q131013",
+  "category": "landmarks",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي دولة نجد أكروبوليس أثينا؟",
+  "answer": "اليونان",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q131416",
+  "category": "landmarks",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي دولة نجد دربند؟",
+  "answer": "روسيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q178835",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد بعلبك؟",
+  "answer": "لبنان",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q9141",
+  "category": "landmarks",
+  "level": "green",
+  "type": "normal",
+  "question": "في أي دولة نجد تاج محل؟",
+  "answer": "الهند",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q9202",
+  "category": "landmarks",
+  "level": "green",
+  "type": "normal",
+  "question": "في أي دولة نجد تمثال الحرية؟",
+  "answer": "الولايات المتحدة",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q7341",
+  "category": "landmarks",
+  "level": "green",
+  "type": "normal",
+  "question": "في أي دولة نجد معسكر أوشفيتز بيركينو؟",
+  "answer": "بولندا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q22647",
+  "category": "landmarks",
+  "level": "green",
+  "type": "normal",
+  "question": "في أي دولة نجد طروادة؟",
+  "answer": "تركيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q180274",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد كاتدرائية شارتر؟",
+  "answer": "فرنسا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q179046",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد فتحبور سيكري؟",
+  "answer": "الهند",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q179570",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد القيروان؟",
+  "answer": "تونس",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q22889",
+  "category": "landmarks",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي دولة نجد باث؟",
+  "answer": "المملكة المتحدة",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q29317",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد باغان؟",
+  "answer": "ميانمار",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q156093",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد تاكسيلا؟",
+  "answer": "باكستان",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q9427",
+  "category": "landmarks",
+  "level": "green",
+  "type": "normal",
+  "question": "في أي دولة نجد تمبكتو؟",
+  "answer": "مالي",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q179883",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد الجزر الإيولية؟",
+  "answer": "إيطاليا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q9213",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد لومبيني؟",
+  "answer": "نيبال",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q180773",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد شوشان؟",
+  "answer": "إيران",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q26732",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد هامبي؟",
+  "answer": "الهند",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q171857",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد قلعة أغرا؟",
+  "answer": "الهند",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q23800",
+  "category": "landmarks",
+  "level": "green",
+  "type": "normal",
+  "question": "في أي دولة نجد البلد؟",
+  "answer": "مالطا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q184427",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد أجانتا؟",
+  "answer": "الهند",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q172613",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد تيوتيهواكان؟",
+  "answer": "المكسيك",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q172697",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد جزر ماركيساس؟",
+  "answer": "فرنسا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q180402",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد متنزه يوسيميتي الوطني؟",
+  "answer": "الولايات المتحدة",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q173148",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد ديلوس؟",
+  "answer": "اليونان",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q187635",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد منارة قطب الدين؟",
+  "answer": "الهند",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q35045",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد بوتوسي؟",
+  "answer": "بوليفيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q36947",
+  "category": "landmarks",
+  "level": "green",
+  "type": "normal",
+  "question": "في أي دولة نجد سالفادور؟",
+  "answer": "البرازيل",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q38095",
+  "category": "landmarks",
+  "level": "green",
+  "type": "normal",
+  "question": "في أي دولة نجد أرخبيل غالاباغوس؟",
+  "answer": "الإكوادور",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q188315",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد بورتو فينيري؟",
+  "answer": "إيطاليا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q38888",
+  "category": "landmarks",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي دولة نجد أوليمبيا؟",
+  "answer": "اليونان",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q39671",
+  "category": "landmarks",
+  "level": "green",
+  "type": "normal",
+  "question": "في أي دولة نجد ستونهنج؟",
+  "answer": "المملكة المتحدة",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q44112",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد قورينا؟",
+  "answer": "ليبيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q45178",
+  "category": "landmarks",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي دولة نجد دار أوبرا سيدني؟",
+  "answer": "أستراليا",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q170047",
+  "category": "landmarks",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي دولة نجد سامراء؟",
+  "answer": "العراق",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q5582862",
+  "category": "landmarks",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي دولة نجد كوسكو؟",
+  "answer": "بيرو",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q3125051",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد ميتيورا؟",
+  "answer": "اليونان",
+  "source": "Wikidata",
+  "license": "CC0"
+ },
+ {
+  "id": "wd-site-Q11812902",
+  "category": "landmarks",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي دولة نجد متنزه سرنكتي الوطني؟",
+  "answer": "تنزانيا",
+  "source": "Wikidata",
+  "license": "CC0"
+ }
+]

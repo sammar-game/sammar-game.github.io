@@ -1,0 +1,602 @@
+[
+ {
+  "id": "food-001",
+  "category": "food",
+  "level": "green",
+  "type": "normal",
+  "question": "ما المكوّن الأساسي في الحمّص بالطحينة؟",
+  "answer": "الحمص",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-002",
+  "category": "food",
+  "level": "green",
+  "type": "normal",
+  "question": "من أي حبوب تُصنع الطحينة؟",
+  "answer": "السمسم",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-003",
+  "category": "food",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما المكوّن الأساسي في الطعمية (الفلافل) المصرية؟",
+  "answer": "الفول",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-004",
+  "category": "food",
+  "level": "green",
+  "type": "normal",
+  "question": "الكبسة طبق شعبي يرتبط أكثر بأي دولة؟",
+  "answer": "السعودية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-005",
+  "category": "food",
+  "level": "green",
+  "type": "normal",
+  "question": "الكسكس طبق أساسي في أي منطقة؟",
+  "answer": "المغرب العربي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-006",
+  "category": "food",
+  "level": "blue",
+  "type": "normal",
+  "question": "من أي حبوب يُصنع البرغل؟",
+  "answer": "القمح",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-007",
+  "category": "food",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الطبق المصري المكوّن من الأرز والعدس والمعكرونة وصلصة الطماطم؟",
+  "answer": "الكشري",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-008",
+  "category": "food",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما المكوّن الأساسي في التبولة؟",
+  "answer": "البقدونس",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-009",
+  "category": "food",
+  "level": "green",
+  "type": "normal",
+  "question": "المنسف طبق وطني لأي دولة؟",
+  "answer": "الأردن",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-010",
+  "category": "food",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما نوع اللبن المجفف الذي يُطبخ به المنسف تقليدياً؟",
+  "answer": "الجميد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-011",
+  "category": "food",
+  "level": "green",
+  "type": "normal",
+  "question": "السوشي (Sushi) من مطبخ أي دولة؟",
+  "answer": "اليابان",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-012",
+  "category": "food",
+  "level": "green",
+  "type": "normal",
+  "question": "من أي دولة جاءت البيتزا في الأصل؟",
+  "answer": "إيطاليا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-013",
+  "category": "food",
+  "level": "blue",
+  "type": "normal",
+  "question": "الباييا (Paella) طبق شهير من أي دولة؟",
+  "answer": "إسبانيا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-014",
+  "category": "food",
+  "level": "green",
+  "type": "normal",
+  "question": "التاكو (Taco) من مطبخ أي دولة؟",
+  "answer": "المكسيك",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-015",
+  "category": "food",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما أغلى بهار في العالم بالوزن؟",
+  "answer": "الزعفران",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-016",
+  "category": "food",
+  "level": "green",
+  "type": "normal",
+  "question": "ما البهار الذي يُضاف عادة إلى القهوة العربية؟",
+  "answer": "الهيل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-017",
+  "category": "food",
+  "level": "green",
+  "type": "normal",
+  "question": "الشاي بالنعناع مشروب شهير في أي دولة؟",
+  "answer": "المغرب",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-018",
+  "category": "food",
+  "level": "blue",
+  "type": "normal",
+  "question": "قمر الدين يُصنع من أي فاكهة؟",
+  "answer": "المشمش",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-019",
+  "category": "food",
+  "level": "blue",
+  "type": "normal",
+  "question": "من أي عجين تُصنع البقلاوة؟",
+  "answer": "رقائق الفيلو",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-020",
+  "category": "food",
+  "level": "red",
+  "type": "normal",
+  "question": "أي دولة هي أكبر منتج للتمور في العالم؟",
+  "answer": "مصر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-021",
+  "category": "food",
+  "level": "blue",
+  "type": "normal",
+  "question": "البطاطس أصلها من أي قارة؟",
+  "answer": "أمريكا الجنوبية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-022",
+  "category": "food",
+  "level": "green",
+  "type": "normal",
+  "question": "الشوكولاتة تُصنع من بذور أي نبات؟",
+  "answer": "الكاكاو",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-023",
+  "category": "food",
+  "level": "red",
+  "type": "normal",
+  "question": "ما المادة التي تجعل الفلفل الحار حاراً؟",
+  "answer": "الكابسيسين",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-024",
+  "category": "food",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الفيتامين الذي يُشتهر به البرتقال؟",
+  "answer": "فيتامين C",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-025",
+  "category": "food",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما البهار الحامض أحمر اللون الذي يميّز المسخّن الفلسطيني؟",
+  "answer": "السماق",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-026",
+  "category": "food",
+  "level": "green",
+  "type": "normal",
+  "question": "لماذا سُمّيت المقلوبة بهذا الاسم؟",
+  "answer": "لأنها تُقلب رأساً على عقب عند التقديم",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-027",
+  "category": "food",
+  "level": "blue",
+  "type": "normal",
+  "question": "الهريسة التونسية معجون مصنوع أساساً من؟",
+  "answer": "الفلفل الحار",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-028",
+  "category": "food",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما الاسم الإنجليزي للباذنجان؟",
+  "answer": "Eggplant",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-029",
+  "category": "food",
+  "level": "green",
+  "type": "normal",
+  "question": "ما المكوّن الأساسي في البابا غنوج؟",
+  "answer": "الباذنجان المشوي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-030",
+  "category": "food",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الذي يميّز سلطة الفتوش عن غيرها؟",
+  "answer": "قطع الخبز المحمّص أو المقلي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-031",
+  "category": "food",
+  "level": "red",
+  "type": "normal",
+  "question": "ما اسم الطبق اليمني من اللحم أو الدجاج المطهو في حفرة تحت الأرض؟",
+  "answer": "المندي / الحنيذ",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-032",
+  "category": "food",
+  "level": "red",
+  "type": "normal",
+  "question": "ما المسحوق الأحمر من الفلفل المجفف الذي يشتهر به المطبخ الهنغاري؟",
+  "answer": "البابريكا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-033",
+  "category": "food",
+  "level": "red",
+  "type": "normal",
+  "question": "من أي بقول يُصنع التوفو؟",
+  "answer": "فول الصويا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-034",
+  "category": "food",
+  "level": "red",
+  "type": "normal",
+  "question": "ما الفاكهة الأساسية في صلصة الغواكامولي المكسيكية؟",
+  "answer": "الأفوكادو",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-035",
+  "category": "food",
+  "level": "red",
+  "type": "normal",
+  "question": "تُستخرج الفانيلا من ثمار أي نوع من النباتات؟",
+  "answer": "الأوركيد / السحلبية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-036",
+  "category": "food",
+  "level": "red",
+  "type": "normal",
+  "question": "ما اسم الخبز الهندي المسطح الذي يُخبز في فرن التندور؟",
+  "answer": "النان",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-037",
+  "category": "food",
+  "level": "red",
+  "type": "normal",
+  "question": "ما اسم الخبز الرقيق جداً الذي يُخبز على الصاج في الخليج؟",
+  "answer": "الرقاق",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-038",
+  "category": "food",
+  "level": "red",
+  "type": "normal",
+  "question": "ما الطبق الخليجي من الشعيرية بالسكر والهيل والزعفران، يُغطّى بالبيض؟",
+  "answer": "البلاليط",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-039",
+  "category": "food",
+  "level": "green",
+  "type": "normal",
+  "question": "أي حشرة تصنع العسل؟",
+  "answer": "النحل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-040",
+  "category": "food",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الفاكهة الصفراء الطويلة التي يحبها القرد؟",
+  "answer": "الموز",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-041",
+  "category": "food",
+  "level": "green",
+  "type": "normal",
+  "question": "ما المشروب الساخن الذي يُصنع من أوراق نبتة ويُشرب مع الحليب أو بدونه؟",
+  "answer": "الشاي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-042",
+  "category": "food",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الحلوى الخليجية من كرات العجين المقلية بالدبس؟",
+  "answer": "اللقيمات",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-043",
+  "category": "food",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما الطبق الشامي من البرغل واللحم المفروم على شكل أصابع أو كرات؟",
+  "answer": "الكبة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-044",
+  "category": "food",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما الحلوى بالجبن والقطر التي تشتهر بها مدينة نابلس؟",
+  "answer": "الكنافة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-045",
+  "category": "food",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما الطبق الخليجي من القمح المطبوخ مع اللحم حتى يصبح متماسكاً؟",
+  "answer": "الهريس",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-046",
+  "category": "food",
+  "level": "blue",
+  "type": "normal",
+  "question": "الرامن طبق نودلز من مطبخ أي دولة؟",
+  "answer": "اليابان",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-047",
+  "category": "food",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما الصلصة الإيطالية الخضراء من الريحان والصنوبر؟",
+  "answer": "البيستو",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-048",
+  "category": "food",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم الجبن اليوناني الأبيض المالح؟",
+  "answer": "الفيتا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-049",
+  "category": "food",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما الفيتامين الذي يصنعه الجسم عند التعرض للشمس؟",
+  "answer": "فيتامين د",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-050",
+  "category": "food",
+  "level": "blue",
+  "type": "normal",
+  "question": "دجاج الزبدة (Butter chicken) طبق من مطبخ أي دولة؟",
+  "answer": "الهند",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-051",
+  "category": "food",
+  "level": "red",
+  "type": "normal",
+  "question": "ما الطبق الكويتي من السمك والأرز المطبوخ بمرقه؟",
+  "answer": "مطبق السمك / مطبق زبيدي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-052",
+  "category": "food",
+  "level": "red",
+  "type": "normal",
+  "question": "ما الحلوى الشهيرة التي تُقدّم مع القهوة في عُمان؟",
+  "answer": "الحلوى العُمانية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-053",
+  "category": "food",
+  "level": "red",
+  "type": "normal",
+  "question": "ما اسم اللبن المجفف المملّح على شكل أقراص في الخليج؟",
+  "answer": "الأقط / البقل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-054",
+  "category": "food",
+  "level": "red",
+  "type": "normal",
+  "question": "ما الغاز الذي تُطلقه الخميرة فينتفخ العجين؟",
+  "answer": "ثاني أكسيد الكربون",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-055",
+  "category": "food",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي بلد اكتُشف نبات البن أولاً؟",
+  "answer": "إثيوبيا / الحبشة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-056",
+  "category": "food",
+  "level": "red",
+  "type": "normal",
+  "question": "ما الميناء اليمني الذي سُمّيت باسمه قهوة «موكا»؟",
+  "answer": "المخا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-057",
+  "category": "food",
+  "level": "red",
+  "type": "normal",
+  "question": "ما الحساء الإسباني البارد من الطماطم والخضار؟",
+  "answer": "الغازباتشو",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-058",
+  "category": "food",
+  "level": "red",
+  "type": "normal",
+  "question": "ما الطبق الكوري من الملفوف المخمّر الحار؟",
+  "answer": "الكيمتشي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-059",
+  "category": "food",
+  "level": "red",
+  "type": "normal",
+  "question": "ما حساء النودلز الفيتنامي الشهير؟",
+  "answer": "الفو",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "food-060",
+  "category": "food",
+  "level": "red",
+  "type": "normal",
+  "question": "من أي طحين يُصنع الكسكس؟",
+  "answer": "السميد",
+  "source": "claude-draft",
+  "license": "own"
+ }
+]

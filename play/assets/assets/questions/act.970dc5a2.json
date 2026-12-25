@@ -1,0 +1,602 @@
+[
+ {
+  "id": "act-001",
+  "category": "act",
+  "level": "green",
+  "type": "act",
+  "question": "أسد",
+  "answer": "أسد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-002",
+  "category": "act",
+  "level": "green",
+  "type": "act",
+  "question": "قطة",
+  "answer": "قطة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-003",
+  "category": "act",
+  "level": "green",
+  "type": "act",
+  "question": "قرد",
+  "answer": "قرد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-004",
+  "category": "act",
+  "level": "green",
+  "type": "act",
+  "question": "فيل",
+  "answer": "فيل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-005",
+  "category": "act",
+  "level": "green",
+  "type": "act",
+  "question": "دجاجة",
+  "answer": "دجاجة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-006",
+  "category": "act",
+  "level": "green",
+  "type": "act",
+  "question": "سبّاح",
+  "answer": "سبّاح",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-007",
+  "category": "act",
+  "level": "green",
+  "type": "act",
+  "question": "طيّار",
+  "answer": "طيّار",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-008",
+  "category": "act",
+  "level": "green",
+  "type": "act",
+  "question": "شرطي",
+  "answer": "شرطي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-009",
+  "category": "act",
+  "level": "green",
+  "type": "act",
+  "question": "طبيب أسنان",
+  "answer": "طبيب أسنان",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-010",
+  "category": "act",
+  "level": "green",
+  "type": "act",
+  "question": "حلّاق",
+  "answer": "حلّاق",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-011",
+  "category": "act",
+  "level": "green",
+  "type": "act",
+  "question": "تنظيف الأسنان",
+  "answer": "تنظيف الأسنان",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-012",
+  "category": "act",
+  "level": "green",
+  "type": "act",
+  "question": "النوم",
+  "answer": "النوم",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-013",
+  "category": "act",
+  "level": "green",
+  "type": "act",
+  "question": "الأكل بالملعقة",
+  "answer": "الأكل بالملعقة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-014",
+  "category": "act",
+  "level": "green",
+  "type": "act",
+  "question": "قيادة سيارة",
+  "answer": "قيادة سيارة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-015",
+  "category": "act",
+  "level": "green",
+  "type": "act",
+  "question": "لعب كرة القدم",
+  "answer": "لعب كرة القدم",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-016",
+  "category": "act",
+  "level": "green",
+  "type": "act",
+  "question": "التصوير بالجوال",
+  "answer": "التصوير بالجوال",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-017",
+  "category": "act",
+  "level": "green",
+  "type": "act",
+  "question": "العطس",
+  "answer": "العطس",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-018",
+  "category": "act",
+  "level": "green",
+  "type": "act",
+  "question": "البكاء",
+  "answer": "البكاء",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-019",
+  "category": "act",
+  "level": "green",
+  "type": "act",
+  "question": "الضحك",
+  "answer": "الضحك",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-020",
+  "category": "act",
+  "level": "green",
+  "type": "act",
+  "question": "الرقص",
+  "answer": "الرقص",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-021",
+  "category": "act",
+  "level": "blue",
+  "type": "act",
+  "question": "طبّاخ",
+  "answer": "طبّاخ",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-022",
+  "category": "act",
+  "level": "blue",
+  "type": "act",
+  "question": "نجّار",
+  "answer": "نجّار",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-023",
+  "category": "act",
+  "level": "blue",
+  "type": "act",
+  "question": "رسّام",
+  "answer": "رسّام",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-024",
+  "category": "act",
+  "level": "blue",
+  "type": "act",
+  "question": "مصوّر",
+  "answer": "مصوّر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-025",
+  "category": "act",
+  "level": "blue",
+  "type": "act",
+  "question": "رجل إطفاء",
+  "answer": "رجل إطفاء",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-026",
+  "category": "act",
+  "level": "blue",
+  "type": "act",
+  "question": "حارس مرمى",
+  "answer": "حارس مرمى",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-027",
+  "category": "act",
+  "level": "blue",
+  "type": "act",
+  "question": "ساحر",
+  "answer": "ساحر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-028",
+  "category": "act",
+  "level": "blue",
+  "type": "act",
+  "question": "رائد فضاء",
+  "answer": "رائد فضاء",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-029",
+  "category": "act",
+  "level": "blue",
+  "type": "act",
+  "question": "غوّاص",
+  "answer": "غوّاص",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-030",
+  "category": "act",
+  "level": "blue",
+  "type": "act",
+  "question": "صيّاد سمك",
+  "answer": "صيّاد سمك",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-031",
+  "category": "act",
+  "level": "blue",
+  "type": "act",
+  "question": "ركوب الخيل",
+  "answer": "ركوب الخيل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-032",
+  "category": "act",
+  "level": "blue",
+  "type": "act",
+  "question": "التزلج على الجليد",
+  "answer": "التزلج على الجليد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-033",
+  "category": "act",
+  "level": "blue",
+  "type": "act",
+  "question": "نفخ البالون",
+  "answer": "نفخ البالون",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-034",
+  "category": "act",
+  "level": "blue",
+  "type": "act",
+  "question": "تغيير إطار السيارة",
+  "answer": "تغيير إطار السيارة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-035",
+  "category": "act",
+  "level": "blue",
+  "type": "act",
+  "question": "تغليف هدية",
+  "answer": "تغليف هدية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-036",
+  "category": "act",
+  "level": "blue",
+  "type": "act",
+  "question": "الملاكمة",
+  "answer": "الملاكمة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-037",
+  "category": "act",
+  "level": "blue",
+  "type": "act",
+  "question": "كوي الملابس",
+  "answer": "كوي الملابس",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-038",
+  "category": "act",
+  "level": "blue",
+  "type": "act",
+  "question": "صبّ القهوة العربية",
+  "answer": "صبّ القهوة العربية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-039",
+  "category": "act",
+  "level": "blue",
+  "type": "act",
+  "question": "طائرة ورقية",
+  "answer": "طائرة ورقية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-040",
+  "category": "act",
+  "level": "blue",
+  "type": "act",
+  "question": "مظلة",
+  "answer": "مظلة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-041",
+  "category": "act",
+  "level": "red",
+  "type": "act",
+  "question": "غوّاص لؤلؤ",
+  "answer": "غوّاص لؤلؤ",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-042",
+  "category": "act",
+  "level": "red",
+  "type": "act",
+  "question": "مذيع نشرة أخبار",
+  "answer": "مذيع نشرة أخبار",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-043",
+  "category": "act",
+  "level": "red",
+  "type": "act",
+  "question": "قائد أوركسترا",
+  "answer": "قائد أوركسترا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-044",
+  "category": "act",
+  "level": "red",
+  "type": "act",
+  "question": "جرّاح",
+  "answer": "جرّاح",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-045",
+  "category": "act",
+  "level": "red",
+  "type": "act",
+  "question": "مروّض أسود",
+  "answer": "مروّض أسود",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-046",
+  "category": "act",
+  "level": "red",
+  "type": "act",
+  "question": "لاعب سيرك على الحبل",
+  "answer": "لاعب سيرك على الحبل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-047",
+  "category": "act",
+  "level": "red",
+  "type": "act",
+  "question": "نحّات",
+  "answer": "نحّات",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-048",
+  "category": "act",
+  "level": "red",
+  "type": "act",
+  "question": "ساعي البريد",
+  "answer": "ساعي البريد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-049",
+  "category": "act",
+  "level": "red",
+  "type": "act",
+  "question": "حكم كرة قدم",
+  "answer": "حكم كرة قدم",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-050",
+  "category": "act",
+  "level": "red",
+  "type": "act",
+  "question": "نادل في مطعم",
+  "answer": "نادل في مطعم",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-051",
+  "category": "act",
+  "level": "red",
+  "type": "act",
+  "question": "زومبي",
+  "answer": "زومبي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-052",
+  "category": "act",
+  "level": "red",
+  "type": "act",
+  "question": "روبوت",
+  "answer": "روبوت",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-053",
+  "category": "act",
+  "level": "red",
+  "type": "act",
+  "question": "بطريق",
+  "answer": "بطريق",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-054",
+  "category": "act",
+  "level": "red",
+  "type": "act",
+  "question": "أخطبوط",
+  "answer": "أخطبوط",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-055",
+  "category": "act",
+  "level": "red",
+  "type": "act",
+  "question": "كنغر",
+  "answer": "كنغر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-056",
+  "category": "act",
+  "level": "red",
+  "type": "act",
+  "question": "تمساح",
+  "answer": "تمساح",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-057",
+  "category": "act",
+  "level": "red",
+  "type": "act",
+  "question": "المشي على القمر",
+  "answer": "المشي على القمر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-058",
+  "category": "act",
+  "level": "red",
+  "type": "act",
+  "question": "زلزال",
+  "answer": "زلزال",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-059",
+  "category": "act",
+  "level": "red",
+  "type": "act",
+  "question": "ضياع المفتاح",
+  "answer": "ضياع المفتاح",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "act-060",
+  "category": "act",
+  "level": "red",
+  "type": "act",
+  "question": "تأخّر عن الطيارة",
+  "answer": "تأخّر عن الطيارة",
+  "source": "claude-draft",
+  "license": "own"
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "id": "characters-001",
+  "category": "characters",
+  "level": "green",
+  "type": "normal",
+  "question": "من أي عمل شخصية «سيمبا»؟",
+  "answer": "الأسد الملك",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-002",
+  "category": "characters",
+  "level": "green",
+  "type": "normal",
+  "question": "من أي عمل شخصية «وودي»؟",
+  "answer": "حكاية لعبة / Toy Story",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-003",
+  "category": "characters",
+  "level": "green",
+  "type": "normal",
+  "question": "من أي عمل شخصية «أولاف»؟",
+  "answer": "ملكة الثلج / Frozen",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-004",
+  "category": "characters",
+  "level": "green",
+  "type": "normal",
+  "question": "من أي عمل شخصية «دوري»؟",
+  "answer": "البحث عن نيمو",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-005",
+  "category": "characters",
+  "level": "green",
+  "type": "normal",
+  "question": "من أي عمل شخصية «هيرميون»؟",
+  "answer": "هاري بوتر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-006",
+  "category": "characters",
+  "level": "green",
+  "type": "normal",
+  "question": "من أي عمل شخصية «بيكاتشو»؟",
+  "answer": "بوكيمون",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-007",
+  "category": "characters",
+  "level": "green",
+  "type": "normal",
+  "question": "من أي عمل شخصية «غوكو»؟",
+  "answer": "دراغون بول",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-008",
+  "category": "characters",
+  "level": "green",
+  "type": "normal",
+  "question": "من أي عمل شخصية «باتريك»؟",
+  "answer": "سبونج بوب",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-009",
+  "category": "characters",
+  "level": "green",
+  "type": "normal",
+  "question": "من أي عمل شخصية «ماكوين»؟",
+  "answer": "سيارات / Cars",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-010",
+  "category": "characters",
+  "level": "green",
+  "type": "normal",
+  "question": "من أي عمل شخصية «الأميرة ياسمين»؟",
+  "answer": "علاء الدين",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-011",
+  "category": "characters",
+  "level": "blue",
+  "type": "normal",
+  "question": "من أي عمل شخصية «بسّام»؟",
+  "answer": "كابتن ماجد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-012",
+  "category": "characters",
+  "level": "blue",
+  "type": "normal",
+  "question": "من أي عمل شخصية «عبسي»؟",
+  "answer": "عدنان ولينا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-013",
+  "category": "characters",
+  "level": "blue",
+  "type": "normal",
+  "question": "من أي عمل شخصية «لوفي»؟",
+  "answer": "ون بيس",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-014",
+  "category": "characters",
+  "level": "blue",
+  "type": "normal",
+  "question": "من أي عمل شخصية «ساسوكي»؟",
+  "answer": "ناروتو",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-015",
+  "category": "characters",
+  "level": "blue",
+  "type": "normal",
+  "question": "من أي عمل شخصية «ران»؟",
+  "answer": "المحقق كونان",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-016",
+  "category": "characters",
+  "level": "blue",
+  "type": "normal",
+  "question": "من أي عمل شخصية «جاك سبارو»؟",
+  "answer": "قراصنة الكاريبي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-017",
+  "category": "characters",
+  "level": "blue",
+  "type": "normal",
+  "question": "من أي عمل شخصية «دارث فيدر»؟",
+  "answer": "حرب النجوم / Star Wars",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-018",
+  "category": "characters",
+  "level": "blue",
+  "type": "normal",
+  "question": "من أي عمل شخصية «شيرخان»؟",
+  "answer": "كتاب الأدغال / ماوكلي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-019",
+  "category": "characters",
+  "level": "blue",
+  "type": "normal",
+  "question": "من أي عمل شخصية «المعلّم شيفو»؟",
+  "answer": "كونغ فو باندا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-020",
+  "category": "characters",
+  "level": "blue",
+  "type": "normal",
+  "question": "من أي عمل شخصية «حسينوه»؟",
+  "answer": "درب الزلق",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-021",
+  "category": "characters",
+  "level": "red",
+  "type": "normal",
+  "question": "من أي عمل شخصية «دوق فليد»؟",
+  "answer": "جريندايزر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-022",
+  "category": "characters",
+  "level": "red",
+  "type": "normal",
+  "question": "من أي عمل شخصية «بيتر راعي الماعز»؟",
+  "answer": "هايدي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-023",
+  "category": "characters",
+  "level": "red",
+  "type": "normal",
+  "question": "من أي عمل شخصية «غاندالف»؟",
+  "answer": "سيد الخواتم",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-024",
+  "category": "characters",
+  "level": "red",
+  "type": "normal",
+  "question": "من أي عمل شخصية «نعمان»؟",
+  "answer": "افتح يا سمسم",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-025",
+  "category": "characters",
+  "level": "red",
+  "type": "normal",
+  "question": "من أي عمل شخصية «الكابتن هادوك»؟",
+  "answer": "مغامرات تان تان",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-026",
+  "category": "characters",
+  "level": "red",
+  "type": "normal",
+  "question": "من أي عمل شخصية «بيلبو باغنز»؟",
+  "answer": "الهوبيت",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-027",
+  "category": "characters",
+  "level": "red",
+  "type": "normal",
+  "question": "من أي عمل شخصية «لينغويني»؟",
+  "answer": "راتاتوي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-028",
+  "category": "characters",
+  "level": "red",
+  "type": "normal",
+  "question": "من أي عمل شخصية «الدكتور واتسون»؟",
+  "answer": "شيرلوك هولمز",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-029",
+  "category": "characters",
+  "level": "red",
+  "type": "normal",
+  "question": "من أي عمل شخصية «ثانوس»؟",
+  "answer": "المنتقمون / Avengers",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-030",
+  "category": "characters",
+  "level": "red",
+  "type": "normal",
+  "question": "من أي عمل شخصية «الجوكر»؟",
+  "answer": "باتمان",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-031",
+  "category": "characters",
+  "level": "green",
+  "type": "normal",
+  "question": "من أي عمل شخصية «سبايك الكلب»؟",
+  "answer": "توم وجيري",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-032",
+  "category": "characters",
+  "level": "green",
+  "type": "normal",
+  "question": "من أي عمل شخصية «فيونا»؟",
+  "answer": "شريك",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-033",
+  "category": "characters",
+  "level": "green",
+  "type": "normal",
+  "question": "من أي عمل شخصية «ماوي»؟",
+  "answer": "موانا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-034",
+  "category": "characters",
+  "level": "green",
+  "type": "normal",
+  "question": "من أي عمل شخصية «غرو»؟",
+  "answer": "أنا الحقير / Despicable Me",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-035",
+  "category": "characters",
+  "level": "green",
+  "type": "normal",
+  "question": "من أي عمل شخصية «بيتر باركر»؟",
+  "answer": "الرجل العنكبوت / سبايدرمان",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-036",
+  "category": "characters",
+  "level": "green",
+  "type": "normal",
+  "question": "من أي عمل شخصية «كلارك كينت»؟",
+  "answer": "سوبرمان",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-037",
+  "category": "characters",
+  "level": "green",
+  "type": "normal",
+  "question": "من أي عمل شخصية «نوبيتا»؟",
+  "answer": "دورايمون",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-038",
+  "category": "characters",
+  "level": "green",
+  "type": "normal",
+  "question": "من أي عمل شخصية «بارت»؟",
+  "answer": "عائلة سيمبسون",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-039",
+  "category": "characters",
+  "level": "green",
+  "type": "normal",
+  "question": "من أي عمل شخصية «هيكاب»؟",
+  "answer": "كيف تروّض تنينك",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-040",
+  "category": "characters",
+  "level": "green",
+  "type": "normal",
+  "question": "من أي عمل شخصية «جودي هوبس»؟",
+  "answer": "زوتوبيا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-041",
+  "category": "characters",
+  "level": "blue",
+  "type": "normal",
+  "question": "من أي عمل شخصية «توني ستارك»؟",
+  "answer": "الرجل الحديدي / المنتقمون",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-042",
+  "category": "characters",
+  "level": "blue",
+  "type": "normal",
+  "question": "من أي عمل شخصية «مايك وازوسكي»؟",
+  "answer": "شركة المرعبين المحدودة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-043",
+  "category": "characters",
+  "level": "blue",
+  "type": "normal",
+  "question": "من أي عمل شخصية «شاغي»؟",
+  "answer": "سكوبي دو",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-044",
+  "category": "characters",
+  "level": "blue",
+  "type": "normal",
+  "question": "من أي عمل شخصية «نيو»؟",
+  "answer": "ماتريكس",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-045",
+  "category": "characters",
+  "level": "blue",
+  "type": "normal",
+  "question": "من أي عمل شخصية «جاك وروز»؟",
+  "answer": "تايتانك",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-046",
+  "category": "characters",
+  "level": "blue",
+  "type": "normal",
+  "question": "من أي عمل شخصية «أبو عصام»؟",
+  "answer": "باب الحارة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-047",
+  "category": "characters",
+  "level": "blue",
+  "type": "normal",
+  "question": "من أي عمل شخصية «تويتي»؟",
+  "answer": "لوني تونز",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-048",
+  "category": "characters",
+  "level": "blue",
+  "type": "normal",
+  "question": "من أي عمل شخصية «ميغيل»؟",
+  "answer": "كوكو",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-049",
+  "category": "characters",
+  "level": "blue",
+  "type": "normal",
+  "question": "من أي عمل شخصية «كارل العجوز»؟",
+  "answer": "فوق / Up",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-050",
+  "category": "characters",
+  "level": "blue",
+  "type": "normal",
+  "question": "من أي عمل شخصية «ميريدا»؟",
+  "answer": "شجاعة / Brave",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-051",
+  "category": "characters",
+  "level": "red",
+  "type": "normal",
+  "question": "من أي عمل شخصية «دوك براون»؟",
+  "answer": "العودة إلى المستقبل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-052",
+  "category": "characters",
+  "level": "red",
+  "type": "normal",
+  "question": "من أي عمل شخصية «سي السيد»؟",
+  "answer": "ثلاثية نجيب محفوظ / بين القصرين",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-053",
+  "category": "characters",
+  "level": "red",
+  "type": "normal",
+  "question": "من أي عمل شخصية «مرجانة»؟",
+  "answer": "علي بابا والأربعين حرامي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-054",
+  "category": "characters",
+  "level": "red",
+  "type": "normal",
+  "question": "من أي عمل شخصية «إيرين ييغر»؟",
+  "answer": "هجوم العمالقة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-055",
+  "category": "characters",
+  "level": "red",
+  "type": "normal",
+  "question": "من أي عمل شخصية «لايت ياغامي»؟",
+  "answer": "مذكرة الموت / Death Note",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-056",
+  "category": "characters",
+  "level": "red",
+  "type": "normal",
+  "question": "من أي عمل شخصية «قحطة»؟",
+  "answer": "درب الزلق",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-057",
+  "category": "characters",
+  "level": "red",
+  "type": "normal",
+  "question": "من أي عمل شخصية «فيتو كورليوني»؟",
+  "answer": "العرّاب",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-058",
+  "category": "characters",
+  "level": "red",
+  "type": "normal",
+  "question": "من أي عمل شخصية «الكابتن نيمو»؟",
+  "answer": "عشرون ألف فرسخ تحت البحر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-059",
+  "category": "characters",
+  "level": "red",
+  "type": "normal",
+  "question": "من أي عمل شخصية «جان فالجان»؟",
+  "answer": "البؤساء",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "characters-060",
+  "category": "characters",
+  "level": "red",
+  "type": "normal",
+  "question": "من أي عمل شخصية «كوازيمودو»؟",
+  "answer": "أحدب نوتردام",
+  "source": "claude-draft",
+  "license": "own"
+ }
+]

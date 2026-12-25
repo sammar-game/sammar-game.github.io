@@ -1,0 +1,602 @@
+[
+ {
+  "id": "translate-001",
+  "category": "translate",
+  "level": "green",
+  "type": "normal",
+  "question": "ما معنى كلمة Apple؟",
+  "answer": "تفاحة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-002",
+  "category": "translate",
+  "level": "green",
+  "type": "normal",
+  "question": "ما معنى كلمة Book؟",
+  "answer": "كتاب",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-003",
+  "category": "translate",
+  "level": "green",
+  "type": "normal",
+  "question": "ما معنى كلمة Water؟",
+  "answer": "ماء / مويه",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-004",
+  "category": "translate",
+  "level": "green",
+  "type": "normal",
+  "question": "ما معنى كلمة Chair؟",
+  "answer": "كرسي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-005",
+  "category": "translate",
+  "level": "green",
+  "type": "normal",
+  "question": "ما معنى كلمة Moon؟",
+  "answer": "قمر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-006",
+  "category": "translate",
+  "level": "green",
+  "type": "normal",
+  "question": "ما معنى كلمة Window؟",
+  "answer": "نافذة / دريشة / شبّاك",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-007",
+  "category": "translate",
+  "level": "green",
+  "type": "normal",
+  "question": "ما معنى كلمة Kitchen؟",
+  "answer": "مطبخ",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-008",
+  "category": "translate",
+  "level": "green",
+  "type": "normal",
+  "question": "ما معنى كلمة Butterfly؟",
+  "answer": "فراشة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-009",
+  "category": "translate",
+  "level": "green",
+  "type": "normal",
+  "question": "ما معنى كلمة Teacher؟",
+  "answer": "معلّم / مدرّس",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-010",
+  "category": "translate",
+  "level": "green",
+  "type": "normal",
+  "question": "ما معنى كلمة Friday؟",
+  "answer": "الجمعة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-011",
+  "category": "translate",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما معنى كلمة Library؟",
+  "answer": "مكتبة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-012",
+  "category": "translate",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما معنى كلمة Mirror؟",
+  "answer": "مرآة / منظرة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-013",
+  "category": "translate",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما معنى كلمة Thunder؟",
+  "answer": "رعد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-014",
+  "category": "translate",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما معنى كلمة Elbow؟",
+  "answer": "كوع / مرفق",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-015",
+  "category": "translate",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما معنى كلمة Pillow؟",
+  "answer": "وسادة / مخدّة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-016",
+  "category": "translate",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما معنى كلمة Ladder؟",
+  "answer": "سُلّم / درج",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-017",
+  "category": "translate",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما معنى كلمة Wheat؟",
+  "answer": "قمح",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-018",
+  "category": "translate",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما معنى كلمة Neighbor؟",
+  "answer": "جار",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-019",
+  "category": "translate",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما معنى كلمة Bridge؟",
+  "answer": "جسر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-020",
+  "category": "translate",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما معنى كلمة Turtle؟",
+  "answer": "سلحفاة / حمسة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-021",
+  "category": "translate",
+  "level": "red",
+  "type": "normal",
+  "question": "ما معنى كلمة Eyebrow؟",
+  "answer": "حاجب",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-022",
+  "category": "translate",
+  "level": "red",
+  "type": "normal",
+  "question": "ما معنى كلمة Ankle؟",
+  "answer": "كاحل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-023",
+  "category": "translate",
+  "level": "red",
+  "type": "normal",
+  "question": "ما معنى كلمة Vinegar؟",
+  "answer": "خل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-024",
+  "category": "translate",
+  "level": "red",
+  "type": "normal",
+  "question": "ما معنى كلمة Owl؟",
+  "answer": "بومة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-025",
+  "category": "translate",
+  "level": "red",
+  "type": "normal",
+  "question": "ما معنى كلمة Squirrel؟",
+  "answer": "سنجاب",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-026",
+  "category": "translate",
+  "level": "red",
+  "type": "normal",
+  "question": "ما معنى كلمة Lighthouse؟",
+  "answer": "منارة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-027",
+  "category": "translate",
+  "level": "red",
+  "type": "normal",
+  "question": "ما معنى كلمة Envelope؟",
+  "answer": "ظرف",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-028",
+  "category": "translate",
+  "level": "red",
+  "type": "normal",
+  "question": "ما معنى كلمة Hedgehog؟",
+  "answer": "قنفذ",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-029",
+  "category": "translate",
+  "level": "red",
+  "type": "normal",
+  "question": "ما معنى كلمة Drought؟",
+  "answer": "جفاف",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-030",
+  "category": "translate",
+  "level": "red",
+  "type": "normal",
+  "question": "ما معنى كلمة Embroidery؟",
+  "answer": "تطريز",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-031",
+  "category": "translate",
+  "level": "green",
+  "type": "normal",
+  "question": "ما معنى كلمة Cat؟",
+  "answer": "قطة / بسّة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-032",
+  "category": "translate",
+  "level": "green",
+  "type": "normal",
+  "question": "ما معنى كلمة Dog؟",
+  "answer": "كلب",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-033",
+  "category": "translate",
+  "level": "green",
+  "type": "normal",
+  "question": "ما معنى كلمة House؟",
+  "answer": "بيت / منزل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-034",
+  "category": "translate",
+  "level": "green",
+  "type": "normal",
+  "question": "ما معنى كلمة Car؟",
+  "answer": "سيارة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-035",
+  "category": "translate",
+  "level": "green",
+  "type": "normal",
+  "question": "ما معنى كلمة Sun؟",
+  "answer": "شمس",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-036",
+  "category": "translate",
+  "level": "green",
+  "type": "normal",
+  "question": "ما معنى كلمة Bread؟",
+  "answer": "خبز",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-037",
+  "category": "translate",
+  "level": "green",
+  "type": "normal",
+  "question": "ما معنى كلمة Milk؟",
+  "answer": "حليب",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-038",
+  "category": "translate",
+  "level": "green",
+  "type": "normal",
+  "question": "ما معنى كلمة Door؟",
+  "answer": "باب",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-039",
+  "category": "translate",
+  "level": "green",
+  "type": "normal",
+  "question": "ما معنى كلمة Tree؟",
+  "answer": "شجرة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-040",
+  "category": "translate",
+  "level": "green",
+  "type": "normal",
+  "question": "ما معنى كلمة Red؟",
+  "answer": "أحمر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-041",
+  "category": "translate",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما معنى كلمة Cloud؟",
+  "answer": "غيمة / سحابة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-042",
+  "category": "translate",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما معنى كلمة Spoon؟",
+  "answer": "ملعقة / خاشوقة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-043",
+  "category": "translate",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما معنى كلمة Desert؟",
+  "answer": "صحراء",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-044",
+  "category": "translate",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما معنى كلمة Island؟",
+  "answer": "جزيرة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-045",
+  "category": "translate",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما معنى كلمة Honey؟",
+  "answer": "عسل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-046",
+  "category": "translate",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما معنى كلمة Garlic؟",
+  "answer": "ثوم",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-047",
+  "category": "translate",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما معنى كلمة Feather؟",
+  "answer": "ريشة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-048",
+  "category": "translate",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما معنى كلمة Wallet؟",
+  "answer": "محفظة / بوك",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-049",
+  "category": "translate",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما معنى كلمة Scissors؟",
+  "answer": "مقص",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-050",
+  "category": "translate",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما معنى كلمة Kidney؟",
+  "answer": "كُلية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-051",
+  "category": "translate",
+  "level": "red",
+  "type": "normal",
+  "question": "ما معنى كلمة Bat؟",
+  "answer": "خفّاش",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-052",
+  "category": "translate",
+  "level": "red",
+  "type": "normal",
+  "question": "ما معنى كلمة Shrimp؟",
+  "answer": "روبيان / جمبري",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-053",
+  "category": "translate",
+  "level": "red",
+  "type": "normal",
+  "question": "ما معنى كلمة Swan؟",
+  "answer": "بجعة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-054",
+  "category": "translate",
+  "level": "red",
+  "type": "normal",
+  "question": "ما معنى كلمة Lettuce؟",
+  "answer": "خس",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-055",
+  "category": "translate",
+  "level": "red",
+  "type": "normal",
+  "question": "ما معنى كلمة Rainbow؟",
+  "answer": "قوس قزح",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-056",
+  "category": "translate",
+  "level": "red",
+  "type": "normal",
+  "question": "ما معنى كلمة Earthquake؟",
+  "answer": "زلزال",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-057",
+  "category": "translate",
+  "level": "red",
+  "type": "normal",
+  "question": "ما معنى كلمة Thumb؟",
+  "answer": "إبهام",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-058",
+  "category": "translate",
+  "level": "red",
+  "type": "normal",
+  "question": "ما معنى كلمة Pomegranate؟",
+  "answer": "رمان",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-059",
+  "category": "translate",
+  "level": "red",
+  "type": "normal",
+  "question": "ما معنى كلمة Cucumber؟",
+  "answer": "خيار",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "translate-060",
+  "category": "translate",
+  "level": "red",
+  "type": "normal",
+  "question": "ما معنى كلمة Lungs؟",
+  "answer": "الرئتان",
+  "source": "claude-draft",
+  "license": "own"
+ }
+]

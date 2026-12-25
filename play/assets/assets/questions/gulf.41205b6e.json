@@ -1,0 +1,602 @@
+[
+ {
+  "id": "gulf-001",
+  "category": "gulf",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة سلطنة عُمان؟",
+  "answer": "مسقط",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-002",
+  "category": "gulf",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عملة دولة الكويت؟",
+  "answer": "الدينار الكويتي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-003",
+  "category": "gulf",
+  "level": "green",
+  "type": "normal",
+  "question": "ما اسم أطول برج في العالم، وهو في دبي؟",
+  "answer": "برج خليفة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-004",
+  "category": "gulf",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة مملكة البحرين؟",
+  "answer": "المنامة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-005",
+  "category": "gulf",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الطائر الذي يُستخدم في رياضة القنص التقليدية في الخليج؟",
+  "answer": "الصقر",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-006",
+  "category": "gulf",
+  "level": "green",
+  "type": "normal",
+  "question": "ماذا كان الغوّاصون يستخرجون من قاع الخليج قديماً؟",
+  "answer": "اللؤلؤ",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-007",
+  "category": "gulf",
+  "level": "green",
+  "type": "normal",
+  "question": "ما المشروب الذي يُقدَّم للضيف مع التمر في المجلس؟",
+  "answer": "القهوة العربية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-008",
+  "category": "gulf",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة دولة قطر؟",
+  "answer": "الدوحة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-009",
+  "category": "gulf",
+  "level": "green",
+  "type": "normal",
+  "question": "كم عدد دول مجلس التعاون الخليجي؟",
+  "answer": "6",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-010",
+  "category": "gulf",
+  "level": "green",
+  "type": "normal",
+  "question": "ما اسم غطاء الرأس الرجالي الذي يُثبَّت بالعقال؟",
+  "answer": "الغترة / الشماغ",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-011",
+  "category": "gulf",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي سنة تأسس مجلس التعاون الخليجي؟",
+  "answer": "1981",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-012",
+  "category": "gulf",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي سنة نالت الكويت استقلالها؟",
+  "answer": "1961",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-013",
+  "category": "gulf",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي سنة قام اتحاد دولة الإمارات العربية المتحدة؟",
+  "answer": "1971",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-014",
+  "category": "gulf",
+  "level": "blue",
+  "type": "normal",
+  "question": "كم عدد الإمارات في دولة الإمارات العربية المتحدة؟",
+  "answer": "7",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-015",
+  "category": "gulf",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم أكبر صحراء رملية في شبه الجزيرة العربية؟",
+  "answer": "الربع الخالي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-016",
+  "category": "gulf",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم الجسر الذي يربط السعودية بالبحرين؟",
+  "answer": "جسر الملك فهد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-017",
+  "category": "gulf",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم المضيق الذي يفصل بين عُمان وإيران؟",
+  "answer": "مضيق هرمز",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-018",
+  "category": "gulf",
+  "level": "blue",
+  "type": "normal",
+  "question": "كم عدد أبراج الكويت الشهيرة على الواجهة البحرية؟",
+  "answer": "3",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-019",
+  "category": "gulf",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي إمارة يقع جامع الشيخ زايد الكبير؟",
+  "answer": "أبوظبي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-020",
+  "category": "gulf",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم السوق الشعبي القديم الشهير في مدينة الكويت؟",
+  "answer": "سوق المباركية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-021",
+  "category": "gulf",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي سنة اكتُشف النفط في حقل برقان بالكويت؟",
+  "answer": "1938",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-022",
+  "category": "gulf",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي سنة اكتُشف النفط في البحرين؟",
+  "answer": "1932",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-023",
+  "category": "gulf",
+  "level": "red",
+  "type": "normal",
+  "question": "ما اسم أعلى جبل في سلطنة عُمان؟",
+  "answer": "جبل شمس",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-024",
+  "category": "gulf",
+  "level": "red",
+  "type": "normal",
+  "question": "ما أكبر جزيرة في الكويت؟",
+  "answer": "بوبيان",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-025",
+  "category": "gulf",
+  "level": "red",
+  "type": "normal",
+  "question": "ما الجزيرة الكويتية التي فيها آثار إغريقية قديمة؟",
+  "answer": "فيلكا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-026",
+  "category": "gulf",
+  "level": "red",
+  "type": "normal",
+  "question": "ما اسم الحضارة القديمة التي قامت في البحرين؟",
+  "answer": "دلمون",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-027",
+  "category": "gulf",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي سنة نالت البحرين استقلالها؟",
+  "answer": "1971",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-028",
+  "category": "gulf",
+  "level": "red",
+  "type": "normal",
+  "question": "ما اسم الميناء الضخم في دبي الذي يُعد من أكبر موانئ العالم؟",
+  "answer": "جبل علي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-029",
+  "category": "gulf",
+  "level": "red",
+  "type": "normal",
+  "question": "ما العملة التي كانت متداولة في الخليج قبل عملاته الحالية؟",
+  "answer": "الروبية الخليجية / الروبية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-030",
+  "category": "gulf",
+  "level": "red",
+  "type": "normal",
+  "question": "ما اسم المغنّي الذي يُنشد للبحّارة على سفن الغوص؟",
+  "answer": "النهّام",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-031",
+  "category": "gulf",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة المملكة العربية السعودية؟",
+  "answer": "الرياض",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-032",
+  "category": "gulf",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عاصمة دولة الإمارات العربية المتحدة؟",
+  "answer": "أبوظبي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-033",
+  "category": "gulf",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عملة المملكة العربية السعودية؟",
+  "answer": "الريال السعودي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-034",
+  "category": "gulf",
+  "level": "green",
+  "type": "normal",
+  "question": "ما عملة دولة الإمارات؟",
+  "answer": "الدرهم الإماراتي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-035",
+  "category": "gulf",
+  "level": "green",
+  "type": "normal",
+  "question": "في أي إمارة تقع جزيرة النخلة؟",
+  "answer": "دبي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-036",
+  "category": "gulf",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الحيوان الذي يُلقّب بسفينة الصحراء؟",
+  "answer": "الجمل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-037",
+  "category": "gulf",
+  "level": "green",
+  "type": "normal",
+  "question": "ما اسم الرقصة الشعبية بالسيوف أو العصي في المناسبات الخليجية؟",
+  "answer": "العرضة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-038",
+  "category": "gulf",
+  "level": "green",
+  "type": "normal",
+  "question": "ما اسم الثوب الأسود الذي تلبسه المرأة فوق ملابسها في الخليج؟",
+  "answer": "العباءة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-039",
+  "category": "gulf",
+  "level": "green",
+  "type": "normal",
+  "question": "ما اسم المكان الذي يستقبل فيه الرجال ضيوفهم في البيت الخليجي؟",
+  "answer": "الديوانية / المجلس",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-040",
+  "category": "gulf",
+  "level": "green",
+  "type": "normal",
+  "question": "من مؤسس دولة الإمارات وأول رئيس لها؟",
+  "answer": "الشيخ زايد بن سلطان آل نهيان",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-041",
+  "category": "gulf",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم أطول برج في الكويت؟",
+  "answer": "برج الحمراء",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-042",
+  "category": "gulf",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم المتحف الشهير على كورنيش الدوحة الذي صممه المعماري آي إم باي؟",
+  "answer": "متحف الفن الإسلامي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-043",
+  "category": "gulf",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي محافظة سعودية تقع آثار الحِجر (مدائن صالح)؟",
+  "answer": "العُلا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-044",
+  "category": "gulf",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم المسطح المائي الذي يصل مضيق هرمز ببحر العرب؟",
+  "answer": "خليج عُمان",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-045",
+  "category": "gulf",
+  "level": "blue",
+  "type": "normal",
+  "question": "أي دولة خليجية تتكوّن من أكثر من 30 جزيرة؟",
+  "answer": "البحرين",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-046",
+  "category": "gulf",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم الملعب الذي استضاف نهائي كأس العالم 2022؟",
+  "answer": "استاد لوسيل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-047",
+  "category": "gulf",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما المدينة العُمانية الجنوبية الشهيرة بموسم الخريف وأمطاره؟",
+  "answer": "صلالة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-048",
+  "category": "gulf",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما المدينة السعودية الملقّبة بعروس البحر الأحمر؟",
+  "answer": "جدة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-049",
+  "category": "gulf",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم السوق التراثي الشهير في قلب الدوحة؟",
+  "answer": "سوق واقف",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-050",
+  "category": "gulf",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم مشروع المدينة المستقبلية في شمال غرب السعودية؟",
+  "answer": "نيوم",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-051",
+  "category": "gulf",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي سنة أُعلن توحيد المملكة العربية السعودية؟",
+  "answer": "1932",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-052",
+  "category": "gulf",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي سنة صدر دستور دولة الكويت؟",
+  "answer": "1962",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-053",
+  "category": "gulf",
+  "level": "red",
+  "type": "normal",
+  "question": "ما نوع السفينة الشراعية الكبيرة التي تنتمي إليها سفينة «فتح الخير» الكويتية؟",
+  "answer": "البوم",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-054",
+  "category": "gulf",
+  "level": "red",
+  "type": "normal",
+  "question": "كم سوراً بُني حول مدينة الكويت القديمة؟",
+  "answer": "3",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-055",
+  "category": "gulf",
+  "level": "red",
+  "type": "normal",
+  "question": "ما اسم المعركة التي وقعت عند القصر الأحمر في الكويت عام 1920؟",
+  "answer": "معركة الجهراء",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-056",
+  "category": "gulf",
+  "level": "red",
+  "type": "normal",
+  "question": "ما اسم الموقع الأثري في البحرين المدرج على قائمة التراث العالمي؟",
+  "answer": "قلعة البحرين",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-057",
+  "category": "gulf",
+  "level": "red",
+  "type": "normal",
+  "question": "ما اسم الواحة السعودية المدرجة في التراث العالمي وتُعد من أكبر واحات النخيل في العالم؟",
+  "answer": "الأحساء",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-058",
+  "category": "gulf",
+  "level": "red",
+  "type": "normal",
+  "question": "ما اسم الحي التاريخي في الدرعية المدرج على قائمة التراث العالمي؟",
+  "answer": "حي الطريف",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-059",
+  "category": "gulf",
+  "level": "red",
+  "type": "normal",
+  "question": "ما اسم القلعة العُمانية المدرجة على قائمة التراث العالمي منذ 1987؟",
+  "answer": "قلعة بهلا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "gulf-060",
+  "category": "gulf",
+  "level": "red",
+  "type": "normal",
+  "question": "من حاكم الكويت وقت استقلالها عام 1961؟",
+  "answer": "الشيخ عبدالله السالم الصباح",
+  "source": "claude-draft",
+  "license": "own"
+ }
+]

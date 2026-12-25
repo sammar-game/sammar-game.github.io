@@ -1,0 +1,602 @@
+[
+ {
+  "id": "tech-001",
+  "category": "tech",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الشركة التي تصنع هاتف آيفون؟",
+  "answer": "آبل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-002",
+  "category": "tech",
+  "level": "green",
+  "type": "normal",
+  "question": "ما نظام تشغيل الهواتف الذي تطوّره قوقل؟",
+  "answer": "أندرويد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-003",
+  "category": "tech",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الجهاز الذي نحرّك به المؤشر على شاشة الكمبيوتر؟",
+  "answer": "الفأرة / الماوس",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-004",
+  "category": "tech",
+  "level": "green",
+  "type": "normal",
+  "question": "ما تطبيق المراسلة الذي تملكه شركة ميتا وشعاره أخضر؟",
+  "answer": "واتساب",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-005",
+  "category": "tech",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الشركة التي تصنع جهاز بلايستيشن؟",
+  "answer": "سوني",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-006",
+  "category": "tech",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الشركة التي تصنع نظام ويندوز؟",
+  "answer": "مايكروسوفت",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-007",
+  "category": "tech",
+  "level": "green",
+  "type": "normal",
+  "question": "ماذا تُسمّى الصورة التي يلتقطها الشخص لنفسه بالهاتف؟",
+  "answer": "سيلفي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-008",
+  "category": "tech",
+  "level": "green",
+  "type": "normal",
+  "question": "ما موقع الفيديو الأشهر الذي تملكه قوقل؟",
+  "answer": "يوتيوب",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-009",
+  "category": "tech",
+  "level": "green",
+  "type": "normal",
+  "question": "ما متصفح الإنترنت الذي تطوّره قوقل؟",
+  "answer": "كروم",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-010",
+  "category": "tech",
+  "level": "green",
+  "type": "normal",
+  "question": "ما اسم المساعد الصوتي في أجهزة آبل؟",
+  "answer": "سيري",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-011",
+  "category": "tech",
+  "level": "blue",
+  "type": "normal",
+  "question": "كم بِت في البايت الواحد؟",
+  "answer": "8",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-012",
+  "category": "tech",
+  "level": "blue",
+  "type": "normal",
+  "question": "من أسس شركة مايكروسوفت مع بول ألن؟",
+  "answer": "بيل غيتس",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-013",
+  "category": "tech",
+  "level": "blue",
+  "type": "normal",
+  "question": "من مؤسس شركة أمازون؟",
+  "answer": "جيف بيزوس",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-014",
+  "category": "tech",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي سنة نزل أول آيفون؟",
+  "answer": "2007",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-015",
+  "category": "tech",
+  "level": "blue",
+  "type": "normal",
+  "question": "ماذا يعني الحرف W في www؟",
+  "answer": "World / عالمي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-016",
+  "category": "tech",
+  "level": "blue",
+  "type": "normal",
+  "question": "من أي دولة شركة سامسونج؟",
+  "answer": "كوريا الجنوبية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-017",
+  "category": "tech",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما لغة البرمجة التي تحمل اسم نوع من الثعابين؟",
+  "answer": "بايثون",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-018",
+  "category": "tech",
+  "level": "blue",
+  "type": "normal",
+  "question": "أيهما أكبر: الجيجابايت أم التيرابايت؟",
+  "answer": "التيرابايت",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-019",
+  "category": "tech",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم الشركة الأم لقوقل؟",
+  "answer": "ألفابت",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-020",
+  "category": "tech",
+  "level": "blue",
+  "type": "normal",
+  "question": "في أي ولاية أمريكية يقع وادي السيليكون؟",
+  "answer": "كاليفورنيا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-021",
+  "category": "tech",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي سنة تأسست شركة قوقل؟",
+  "answer": "1998",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-022",
+  "category": "tech",
+  "level": "red",
+  "type": "normal",
+  "question": "ماذا يعني اختصار CPU؟",
+  "answer": "وحدة المعالجة المركزية",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-023",
+  "category": "tech",
+  "level": "red",
+  "type": "normal",
+  "question": "من العالم البريطاني الذي اخترع الشبكة العنكبوتية العالمية (الويب)؟",
+  "answer": "تيم بيرنرز لي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-024",
+  "category": "tech",
+  "level": "red",
+  "type": "normal",
+  "question": "سُمّيت تقنية بلوتوث على اسم ملك من أي دولة؟",
+  "answer": "الدنمارك",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-025",
+  "category": "tech",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي سنة انطلق موقع يوتيوب؟",
+  "answer": "2005",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-026",
+  "category": "tech",
+  "level": "red",
+  "type": "normal",
+  "question": "ما الشركة التي صنعت أول هاتف محمول سنة 1973؟",
+  "answer": "موتورولا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-027",
+  "category": "tech",
+  "level": "red",
+  "type": "normal",
+  "question": "من تُعدّ أول مبرمجة في التاريخ؟",
+  "answer": "آدا لوفليس",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-028",
+  "category": "tech",
+  "level": "red",
+  "type": "normal",
+  "question": "ما لغة البرمجة التي تحمل اسم جزيرة إندونيسية؟",
+  "answer": "جافا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-029",
+  "category": "tech",
+  "level": "red",
+  "type": "normal",
+  "question": "ما اسم حاسوب IBM الذي هزم بطل العالم كاسباروف في الشطرنج سنة 1997؟",
+  "answer": "ديب بلو",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-030",
+  "category": "tech",
+  "level": "red",
+  "type": "normal",
+  "question": "كيف يُقرأ الرمز @ بالإنجليزية في البريد الإلكتروني؟",
+  "answer": "at",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-031",
+  "category": "tech",
+  "level": "green",
+  "type": "normal",
+  "question": "ما اسم الشبكة اللاسلكية التي نتصل بها بالإنترنت في البيت؟",
+  "answer": "واي فاي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-032",
+  "category": "tech",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الشركة التي تصنع هواتف جالكسي؟",
+  "answer": "سامسونج",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-033",
+  "category": "tech",
+  "level": "green",
+  "type": "normal",
+  "question": "ما تطبيق الفيديوهات القصيرة الذي شعاره نوتة موسيقية؟",
+  "answer": "تيك توك",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-034",
+  "category": "tech",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الشركة التي تملك فيسبوك وإنستغرام؟",
+  "answer": "ميتا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-035",
+  "category": "tech",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الجهاز الذي نطبع به الأوراق من الكمبيوتر؟",
+  "answer": "الطابعة",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-036",
+  "category": "tech",
+  "level": "green",
+  "type": "normal",
+  "question": "ما التطبيق الذي شعاره شبح أبيض على خلفية صفراء؟",
+  "answer": "سناب شات",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-037",
+  "category": "tech",
+  "level": "green",
+  "type": "normal",
+  "question": "ما اسم المتجر الذي نحمّل منه التطبيقات في الآيفون؟",
+  "answer": "آب ستور",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-038",
+  "category": "tech",
+  "level": "green",
+  "type": "normal",
+  "question": "بماذا نكتب الحروف على الكمبيوتر؟",
+  "answer": "لوحة المفاتيح / الكيبورد",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-039",
+  "category": "tech",
+  "level": "green",
+  "type": "normal",
+  "question": "ما الشركة اليابانية التي تصنع جهاز سويتش؟",
+  "answer": "نينتندو",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-040",
+  "category": "tech",
+  "level": "green",
+  "type": "normal",
+  "question": "ماذا نسمّي الوجوه والرموز الصغيرة في الرسائل؟",
+  "answer": "إيموجي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-041",
+  "category": "tech",
+  "level": "blue",
+  "type": "normal",
+  "question": "من مؤسس شركتي تسلا وسبيس إكس؟",
+  "answer": "إيلون ماسك",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-042",
+  "category": "tech",
+  "level": "blue",
+  "type": "normal",
+  "question": "من أسس شركة آبل مع ستيف وزنياك؟",
+  "answer": "ستيف جوبز",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-043",
+  "category": "tech",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم نظام التشغيل في أجهزة الآيفون؟",
+  "answer": "iOS",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-044",
+  "category": "tech",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما الاسم الجديد لموقع تويتر؟",
+  "answer": "إكس / X",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-045",
+  "category": "tech",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما متصفح الإنترنت الذي تطوّره آبل؟",
+  "answer": "سفاري",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-046",
+  "category": "tech",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم برنامج الجداول الحسابية من مايكروسوفت؟",
+  "answer": "إكسل",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-047",
+  "category": "tech",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم برنامج العروض التقديمية من مايكروسوفت؟",
+  "answer": "باوربوينت",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-048",
+  "category": "tech",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما الشركة الفنلندية التي اشتهرت بهواتفها قديماً؟",
+  "answer": "نوكيا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-049",
+  "category": "tech",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما اسم المساعد الصوتي من أمازون؟",
+  "answer": "أليكسا",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-050",
+  "category": "tech",
+  "level": "blue",
+  "type": "normal",
+  "question": "ما تطبيق الاجتماعات بالفيديو الذي انتشر وقت كورونا؟",
+  "answer": "زووم",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-051",
+  "category": "tech",
+  "level": "red",
+  "type": "normal",
+  "question": "ما الشركة الصينية التي تملك تيك توك؟",
+  "answer": "بايت دانس",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-052",
+  "category": "tech",
+  "level": "red",
+  "type": "normal",
+  "question": "ماذا يعني اختصار GPS؟",
+  "answer": "النظام العالمي لتحديد المواقع",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-053",
+  "category": "tech",
+  "level": "red",
+  "type": "normal",
+  "question": "ما وحدة قياس سرعة المعالج؟",
+  "answer": "الهيرتز / جيجاهيرتز",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-054",
+  "category": "tech",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي سنة تأسست شركة آبل؟",
+  "answer": "1976",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-055",
+  "category": "tech",
+  "level": "red",
+  "type": "normal",
+  "question": "في أي سنة تأسست شركة مايكروسوفت؟",
+  "answer": "1975",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-056",
+  "category": "tech",
+  "level": "red",
+  "type": "normal",
+  "question": "ما اسم أول قمر صناعي في التاريخ؟",
+  "answer": "سبوتنيك",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-057",
+  "category": "tech",
+  "level": "red",
+  "type": "normal",
+  "question": "ماذا يعني اختصار RAM؟",
+  "answer": "ذاكرة الوصول العشوائي",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-058",
+  "category": "tech",
+  "level": "red",
+  "type": "normal",
+  "question": "من الشريك المؤسس والرئيس التنفيذي لشركة إنفيديا؟",
+  "answer": "جنسن هوانغ",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-059",
+  "category": "tech",
+  "level": "red",
+  "type": "normal",
+  "question": "كم بِت في عنوان IPv4؟",
+  "answer": "32",
+  "source": "claude-draft",
+  "license": "own"
+ },
+ {
+  "id": "tech-060",
+  "category": "tech",
+  "level": "red",
+  "type": "normal",
+  "question": "من مؤسسا شركة قوقل؟",
+  "answer": "لاري بيج وسيرغي برين",
+  "source": "claude-draft",
+  "license": "own"
+ }
+]
